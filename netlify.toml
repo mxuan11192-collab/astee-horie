@@ -1,8 +1,9 @@
 [build]
   command = "npm run build"
+  publish = ".next"
 
 [build.environment]
   NODE_VERSION = "20"
 
-# Next.js: dung Runtime "Next.js" tren Netlify UI (Build settings).
-# KHONG them [[plugins]] @netlify/plugin-nextjs — gay loi publish directory.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
