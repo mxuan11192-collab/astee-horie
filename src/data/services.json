@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "slug": "tu-van-thiet-ke-khong-gian",
+    "name": "Tư vấn & Thiết kế không gian",
+    "shortDescription": "Chọn phong cách và texture phù hợp — Japanese Inspired, Modern Luxury.",
+    "description": "Đội ngũ ASTEE HORIE tư vấn lựa chọn phong cách Gold/Silver, bố trí panel và ánh sáng LED phù hợp từng không gian: café, salon, spa, khách sạn, văn phòng, toilet.",
+    "image": "/images/catalogue/slide-04/hero.png",
+    "process": [
+      { "step": 1, "title": "Design Selection", "description": "Chọn phong cách và texture ưa thích." },
+      { "step": 2, "title": "Space Measurement", "description": "Xác nhận kích thước tường và khu vực lắp đặt." },
+      { "step": 3, "title": "Panel Production", "description": "Sản xuất và tùy chỉnh panel theo yêu cầu." },
+      { "step": 4, "title": "Installation", "description": "Lắp đặt tại chỗ nhanh, tối thiểu gián đoạn." },
+      { "step": 5, "title": "Final Styling", "description": "Điều chỉnh ánh sáng và décor cho hiệu ứng tối ưu." }
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "cai-tao-nhanh-cafe",
+    "name": "Cải tạo nhanh Café & F&B",
+    "shortDescription": "Before → After — biến đổi không gian F&B với panel và ánh sáng ấm.",
+    "description": "Giải pháp cải tạo nhanh cho café, nhà hàng. Tăng ấn tượng khách hàng, cải thiện hình ảnh thương hiệu và khuyến khích chia sẻ SNS.",
+    "image": "/images/catalogue/slide-02/hero.png",
+    "process": [
+      { "step": 1, "title": "Khảo sát Before", "description": "Đánh giá hiện trạng không gian." },
+      { "step": 2, "title": "Thiết kế After", "description": "Phương án panel + LED lighting." },
+      { "step": 3, "title": "Thi công", "description": "Lắp panel trong 1-3 ngày." },
+      { "step": 4, "title": "Bàn giao", "description": "Không gian mới sẵn sàng kinh doanh." }
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "lap-dat-panel-chuyen-nghiep",
+    "name": "Lắp đặt Panel chuyên nghiệp",
+    "shortDescription": "Easy to install — dịch vụ lắp đặt panel chuyên nghiệp.",
+    "description": "Lắp đặt chuyên nghiệp với quy trình 3 bước: vệ sinh bề mặt → bôi keo chuyên dụng → gắn panel và hoàn thiện ánh sáng.",
+    "image": "/images/services/panel-installation-process.png",
+    "process": [
+      { "step": 1, "title": "Vệ sinh bề mặt", "description": "Làm sạch tường trước khi lắp." },
+      { "step": 2, "title": "Bôi keo chuyên dụng", "description": "Sử dụng keo dán chuyên dụng cho panel." },
+      { "step": 3, "title": "Gắn panel", "description": "Lắp panel và hoàn thiện LED/décor." }
+    ]
+  },
+  {
+    "id": "4",
+    "slug": "giai-phap-toilet-space",
+    "name": "Giải pháp Toilet Space",
+    "shortDescription": "Panel chống ẩm, chịu hóa chất — phù hợp môi trường vệ sinh khắc nghiệt.",
+    "description": "The Gold of Toilet được thiết kế đặc biệt cho không gian vệ sinh — panel chống ẩm, chịu nhiệt và hóa chất tẩy rửa.",
+    "image": "/images/services/toilet-space-showcase.png",
+    "process": [
+      { "step": 1, "title": "Đánh giá môi trường", "description": "Kiểm tra điều kiện ẩm, nhiệt." },
+      { "step": 2, "title": "Chọn vật liệu", "description": "Panel Silver/Gold phù hợp môi trường." },
+      { "step": 3, "title": "Lắp đặt & kiểm tra", "description": "Đảm bảo chống nước, chống bong." }
+    ]
+  }
+]

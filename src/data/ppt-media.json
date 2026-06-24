@@ -1,0 +1,97 @@
+{
+  "slides": [
+    {
+      "slide": 1,
+      "hero": "/images/catalogue/slide-01/hero.png",
+      "images": [
+        "/images/catalogue/slide-01/hero.png",
+        "/images/catalogue/slide-01/01.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "hero": "/images/catalogue/slide-02/hero.png",
+      "images": [
+        "/images/catalogue/slide-02/hero.png",
+        "/images/catalogue/slide-02/01.png",
+        "/images/catalogue/slide-02/02.png",
+        "/images/catalogue/slide-02/03.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "hero": "/images/catalogue/slide-03/hero.png",
+      "images": [
+        "/images/catalogue/slide-03/hero.png",
+        "/images/catalogue/slide-03/01.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "hero": "/images/catalogue/slide-04/hero.png",
+      "images": [
+        "/images/catalogue/slide-04/hero.png",
+        "/images/catalogue/slide-04/01.png",
+        "/images/catalogue/slide-04/02.png",
+        "/images/catalogue/slide-04/03.png",
+        "/images/catalogue/slide-04/04.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "hero": "/images/catalogue/slide-05/hero.png",
+      "images": [
+        "/images/catalogue/slide-05/hero.png",
+        "/images/catalogue/slide-05/01.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "hero": "/images/catalogue/slide-06/hero.png",
+      "images": [
+        "/images/catalogue/slide-06/hero.png",
+        "/images/catalogue/slide-06/01.png",
+        "/images/catalogue/slide-06/02.png",
+        "/images/catalogue/slide-06/03.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "hero": "/images/catalogue/slide-07/hero.png",
+      "images": [
+        "/images/catalogue/slide-07/hero.png",
+        "/images/catalogue/slide-07/01.png",
+        "/images/catalogue/slide-07/02.png",
+        "/images/catalogue/slide-07/03.png",
+        "/images/catalogue/slide-07/04.png",
+        "/images/catalogue/slide-07/05.png",
+        "/images/catalogue/slide-07/06.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "hero": "/images/catalogue/slide-08/hero.png",
+      "images": [
+        "/images/catalogue/slide-08/hero.png",
+        "/images/catalogue/slide-08/01.png",
+        "/images/catalogue/slide-08/02.png",
+        "/images/catalogue/slide-08/03.png"
+      ]
+    },
+    {
+      "slide": 9,
+      "hero": "/images/catalogue/slide-09/hero.png",
+      "images": [
+        "/images/catalogue/slide-09/hero.png"
+      ]
+    },
+    {
+      "slide": 10,
+      "hero": "/images/catalogue/slide-10/hero.png",
+      "images": [
+        "/images/catalogue/slide-10/hero.png",
+        "/images/catalogue/slide-10/01.png"
+      ]
+    }
+  ]
+}

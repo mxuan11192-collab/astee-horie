@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "title": "The Gold of Toilet | ASTEE HORIE VN",
+    "description": "ASTEE HORIE VN — giải pháp tấm ốp tường trang trí cao cấp The Gold of Toilet. Phong cách Nhật Bản, hoàn thiện Gold & Silver, lắp đặt nhanh, không gian premium."
+  },
+  "common": {
+    "readMore": "Xem thêm",
+    "viewAll": "Xem tất cả",
+    "learnMore": "Tìm hiểu thêm",
+    "contactUs": "Liên hệ",
+    "getQuote": "Báo giá",
+    "requestQuote": "Báo giá",
+    "callNow": "Call Now",
+    "callNowEmoji": "📞 Call Now",
+    "zaloEmoji": "💬 Zalo",
+    "requestQuoteEmoji": "📧 Request Quote",
+    "sendRequest": "Gửi yêu cầu",
+    "sending": "Đang gửi...",
+    "close": "Đóng",
+    "home": "Trang chủ",
+    "slide": "Slide",
+    "before": "Trước",
+    "after": "Sau",
+    "catalogue": "Catalogue",
+    "downloadPdf": "Tải PDF",
+    "specifications": "Thông số kỹ thuật",
+    "relatedProducts": "Sản phẩm liên quan",
+    "share": "Chia sẻ",
+    "applyNow": "Ứng tuyển ngay",
+    "requirements": "Yêu cầu",
+    "benefits": "Quyền lợi",
+    "process": "Quy trình",
+    "result": "Kết quả",
+    "client": "Khách hàng",
+    "duration": "Thời gian",
+    "category": "Danh mục",
+    "allRights": "Bảo lưu mọi quyền.",
+    "designedBy": "Thiết kế bởi The Gold of Toilet Team"
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "products": "Sản phẩm",
+    "services": "Dịch vụ",
+    "projects": "Dự án",
+    "news": "Tin tức",
+    "gallery": "Thư viện",
+    "careers": "Tuyển dụng",
+    "contact": "Liên hệ"
+  },
+  "footer": {
+    "quickLinks": "Liên kết nhanh",
+    "policies": "Chính sách",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "contactTitle": "Liên hệ"
+  },
+  "company": {
+    "name": "ASTEE HORIE VN",
+    "productLine": "The Gold of Toilet",
+    "tagline": "Biến đổi không gian — Concept tấm ốp tường trang trí",
+    "description": "ASTEE HORIE VN chuyên cung cấp giải pháp tấm ốp tường trang trí cao cấp The Gold of Toilet — phong cách Japanese Inspired với hai phiên bản Gold & Silver. Công nghệ panel nhẹ, lắp đặt nhanh, hoàn thiện premium. Chúng tôi không chỉ bán tấm ốp — chúng tôi tạo nên không gian đáng nhớ.",
+    "vision": "Biến mọi không gian thông thường thành trải nghiệm đáng nhớ — tạo ấn tượng mạnh, không khí tốt hơn và giá trị thương hiệu cao hơn.",
+    "mission": "Cung cấp giải pháp tấm ốp tường trang trí nhẹ, lắp đặt dễ dàng, hoàn thiện cao cấp — giúp cải tạo không gian nhanh chóng với chi phí tối ưu.",
+    "workingHours": "Thứ 2 - Thứ 7: 8:00 - 17:30",
+    "address": "Lô B-2.5, Đường D1, KCN Đồng An 2, Phường Bình Dương, TP. Hồ Chí Minh",
+    "founded": "2015"
+  },
+  "home": {
+    "hero": {
+      "badge": "The Gold of Toilet — ASTEE HORIE",
+      "title": "Biến đổi",
+      "titleHighlight": "không gian",
+      "subtitle": "Biến đổi không gian — Concept tấm ốp tường trang trí",
+      "description": "Phong cách Nhật Bản • Không khí cao cấp • Lắp đặt dễ dàng — Hoàn thiện Gold & Silver",
+      "viewProducts": "Xem sản phẩm",
+      "viewCatalogue": "Xem Catalogue",
+      "imageAlt": "Dây chuyền phủ hoàn thiện vàng panel trong nhà máy — ASTEE HORIE"
+    },
+    "intro": {
+      "subtitle": "Về chúng tôi"
+    },
+    "products": {
+      "subtitle": "Sản phẩm",
+      "title": "Sản phẩm nổi bật",
+      "description": "The Gold of Toilet — tấm ốp trang trí cao cấp, công nghệ panel nhẹ"
+    },
+    "whyUs": {
+      "subtitle": "Lý do chọn",
+      "title": "Tại sao chọn ASTEE HORIE",
+      "description": "Giải pháp cải tạo thị giác nhanh — Small Renovation, Big Impression"
+    },
+    "catalogue": {
+      "subtitle": "Catalogue",
+      "title": "The Gold of Toilet — Nội dung Catalogue",
+      "description": "Ảnh tách riêng từ file PowerPoint — độ nét cao, từng hình ảnh hiển thị rõ ràng theo từng slide"
+    },
+    "stats": {
+      "subtitle": "Con số",
+      "title": "ASTEE HORIE trong con số"
+    },
+    "clients": {
+      "subtitle": "Đối tác",
+      "title": "Khách hàng & Đối tác"
+    },
+    "testimonials": {
+      "subtitle": "Phản hồi",
+      "title": "Khách hàng nói gì"
+    },
+    "beforeAfter": {
+      "subtitle": "Before / After",
+      "title": "Sức mạnh Before → After",
+      "description": "Một thay đổi nhỏ có thể biến đổi toàn bộ không gian — công cụ marketing mạnh nhất."
+    },
+    "contact": {
+      "subtitle": "Liên hệ",
+      "title": "Liên hệ nhanh",
+      "description": "Để lại thông tin, chúng tôi sẽ phản hồi trong 24 giờ",
+      "address": "Địa chỉ",
+      "hotline": "Hotline",
+      "email": "Email"
+    },
+    "map": {
+      "title": "Vị trí văn phòng"
+    }
+  },
+  "applicationForm": {
+    "title": "Ứng tuyển",
+    "coverLetter": "Thư giới thiệu",
+    "uploadCv": "Tải lên CV (PDF, DOC - tối đa 5MB)",
+    "submit": "Gửi hồ sơ",
+    "success": "Hồ sơ đã được gửi thành công!"
+  },
+  "quoteForm": {
+    "title": "LIÊN HỆ VỚI CHÚNG TÔI",
+    "description": "Hãy gửi thông tin cho chúng tôi, đội ngũ ASTEE HORIE VN sẽ liên hệ và tư vấn giải pháp phù hợp trong thời gian sớm nhất.",
+    "labels": {
+      "name": "Họ và tên / Full Name / お名前 *",
+      "company": "Công ty / Company / 会社名",
+      "country": "Quốc gia / Country / 国",
+      "phone": "Số điện thoại / Phone Number / 電話番号 *",
+      "email": "Email *",
+      "projectType": "Loại công trình / Project Type",
+      "area": "Diện tích dự kiến (m²)",
+      "quantity": "Số lượng dự kiến",
+      "colors": "Màu sắc quan tâm",
+      "budget": "Ngân sách dự kiến",
+      "timeline": "Thời gian triển khai",
+      "requirements": "Nội dung yêu cầu"
+    },
+    "requirementsPlaceholder": "Mô tả nhu cầu, hình ảnh hoặc bản vẽ đính kèm.",
+    "uploadLabel": "Tệp đính kèm",
+    "uploadTypes": "PDF · JPG · PNG · AutoCAD File · ZIP",
+    "uploadMaxSize": "Dung lượng tối đa: 20MB",
+    "uploadChoose": "Chọn tệp đính kèm",
+    "submit": "NHẬN BÁO GIÁ",
+    "sending": "Đang gửi...",
+    "close": "Đóng",
+    "successTitle": "Gửi yêu cầu thành công",
+    "successMessage": "Cảm ơn quý khách đã gửi yêu cầu.\nĐội ngũ ASTEE HORIE VN sẽ liên hệ trong vòng 24 giờ làm việc.",
+    "error": "Có lỗi xảy ra. Vui lòng gọi hotline ",
+    "errorMaxSize": "Tổng dung lượng tệp vượt quá 20MB.",
+    "errorFileType": "Định dạng tệp không được hỗ trợ.",
+    "projectTypes": {
+      "cafe": "Cafe",
+      "restaurant": "Restaurant",
+      "hair_salon": "Hair Salon",
+      "spa": "Spa",
+      "hotel": "Hotel",
+      "office": "Office",
+      "retail_store": "Retail Store",
+      "residential": "Residential",
+      "other": "Other"
+    }
+  },
+  "form": {
+    "title": "Gửi tin nhắn",
+    "quoteTitle": "Gửi yêu cầu báo giá",
+    "name": "Họ và tên *",
+    "phone": "Số điện thoại *",
+    "email": "Email *",
+    "product": "Sản phẩm quan tâm",
+    "message": "Nội dung *",
+    "success": "Cảm ơn bạn! Chúng tôi sẽ liên hệ trong 24h.",
+    "error": "Có lỗi xảy ra. Vui lòng gọi hotline."
+  },
+  "pages": {
+    "about": {
+      "title": "Giới thiệu",
+      "pageHeading": "Giới thiệu về ASTEE HORIE VN",
+      "subtitle": "Kiến tạo giá trị bằng công nghệ Nhật Bản",
+      "aboutUsHeading": "Về chúng tôi",
+      "introP1": "ASTEE HORIE VN là doanh nghiệp 100% vốn Nhật Bản, chuyên cung cấp các giải pháp xử lý bề mặt và gia công hoàn thiện sản phẩm cho các ngành điện tử, ô tô, gia dụng và công nghiệp phụ trợ.",
+      "introP2": "Với công nghệ tiên tiến từ Nhật Bản, hệ thống quản lý chất lượng nghiêm ngặt cùng đội ngũ kỹ thuật giàu kinh nghiệm, ASTEE HORIE VN cam kết mang đến những sản phẩm có chất lượng cao, độ chính xác vượt trội và đáp ứng các tiêu chuẩn quốc tế.",
+      "introP3": "Chúng tôi không ngừng đổi mới công nghệ và nâng cao năng lực sản xuất nhằm tạo ra giá trị bền vững cho khách hàng và đối tác.",
+      "productHighlightTitle": "Sản phẩm nổi bật – Miếng dán tường trang trí",
+      "productHighlightP1": "Bên cạnh các hoạt động sản xuất cốt lõi, ASTEE HORIE VN phát triển các giải pháp trang trí nội thất hiện đại với dòng sản phẩm miếng dán tường cao cấp. Chúng tôi mang đến những giải pháp giúp nâng tầm không gian sống và kinh doanh thông qua các thiết kế tinh tế, sang trọng và dễ ứng dụng.",
+      "productHighlightP2": "Miếng dán tường trang trí của ASTEE HORIE VN là giải pháp nhanh chóng và tiết kiệm chi phí để cải tạo và làm mới không gian. Với thiết kế hiện đại và chất lượng vượt trội, sản phẩm phù hợp cho nhiều khu vực như nhà ở, văn phòng, salon tóc, nhà hàng, khách sạn và cửa hàng bán lẻ.",
+      "advantagesTitle": "Ưu điểm nổi bật",
+      "advantages": [
+        "Thiết kế cao cấp, hiện đại và sang trọng",
+        "Dễ dàng thi công, bảo trì và thay thế",
+        "Cải tạo không gian nhanh chóng với chi phí tối ưu",
+        "Chất liệu bền bỉ, đảm bảo tính thẩm mỹ lâu dài",
+        "Phù hợp với nhiều phong cách và không gian nội thất khác nhau"
+      ],
+      "closingTagline": "ASTEE HORIE VN – Công nghệ Nhật Bản, nâng tầm không gian và kiến tạo giá trị bền vững.",
+      "description": "Doanh nghiệp 100% vốn Nhật Bản — xử lý bề mặt, gia công hoàn thiện và miếng dán tường trang trí cao cấp",
+      "visionTitle": "Tầm nhìn",
+      "missionTitle": "Sứ mệnh",
+      "valuesTitle": "Giá trị cốt lõi",
+      "historyTitle": "Lịch sử phát triển",
+      "applicationsTitle": "Ứng dụng không gian",
+      "designTitle": "Phong cách thiết kế",
+      "orgTitle": "Cơ cấu tổ chức"
+    },
+    "products": {
+      "title": "Sản phẩm",
+      "description": "The Gold of Toilet — Wall Panel Gold & Silver, công nghệ panel nhẹ, keo chuyên dụng"
+    },
+    "services": {
+      "title": "Dịch vụ",
+      "description": "Tư vấn thiết kế, cải tạo nhanh, lắp đặt chuyên nghiệp và giải pháp toilet space"
+    },
+    "projects": {
+      "title": "Dự án",
+      "description": "Dự án thực tế — Before/After, café, salon, khách sạn, toilet space",
+      "projectDesc": "Mô tả dự án",
+      "resultTitle": "Kết quả đạt được"
+    },
+    "news": {
+      "title": "Tin tức",
+      "description": "Tin tức & kiến thức về The Gold of Toilet và công nghệ panel"
+    },
+    "gallery": {
+      "title": "Thư viện ảnh",
+      "description": "Hình ảnh catalogue, quy trình và kiểm định chất lượng",
+      "catalogueTitle": "Catalogue ASTEE HORIE"
+    },
+    "careers": {
+      "title": "Tuyển dụng",
+      "description": "Cơ hội nghề nghiệp tại ASTEE HORIE VN"
+    },
+    "contact": {
+      "title": "Liên hệ",
+      "description": "Chúng tôi luôn sẵn sàng hỗ trợ bạn",
+      "mapTitle": "Google Maps"
+    },
+    "privacy": {
+      "title": "Chính sách bảo mật",
+      "description": "Chính sách bảo mật thông tin khách hàng ASTEE HORIE"
+    },
+    "terms": {
+      "title": "Điều khoản sử dụng",
+      "description": "Điều khoản sử dụng website ASTEE HORIE"
+    }
+  },
+  "whyChooseUs": [
+    {
+      "title": "Nhẹ",
+      "description": "Panel nhẹ 12.5x12.5cm — dễ xử lý và lắp đặt."
+    },
+    {
+      "title": "Lắp đặt dễ",
+      "description": "Lắp nhanh, tiết kiệm thời gian và chi phí."
+    },
+    {
+      "title": "Bền bỉ",
+      "description": "Chất liệu cao cấp, bền bỉ theo thời gian."
+    },
+    {
+      "title": "Cao cấp",
+      "description": "Nâng tầm không gian với vẻ ngoài sang trọng."
+    },
+    {
+      "title": "Chống nước",
+      "description": "Chống nước — phù hợp toilet space và spa."
+    },
+    {
+      "title": "Thân thiện SNS",
+      "description": "Thiết kế đẹp trên ảnh và video mạng xã hội."
+    }
+  ],
+  "stats": [
+    {
+      "value": "10",
+      "label": "Slide catalogue",
+      "suffix": "+"
+    },
+    {
+      "value": "12.5",
+      "label": "Kích thước panel",
+      "suffix": " cm"
+    },
+    {
+      "value": "8",
+      "label": "Ứng dụng không gian",
+      "suffix": "+"
+    },
+    {
+      "value": "100",
+      "label": "Test môi trường đạt",
+      "suffix": "%"
+    }
+  ],
+  "coreValues": [
+    {
+      "title": "Vẻ ngoài cao cấp",
+      "description": "Nâng tầm không gian với vẻ ngoài sang trọng, hiện đại và độc đáo."
+    },
+    {
+      "title": "Lắp đặt dễ dàng",
+      "description": "Lắp nhanh, ít bụi, ít tiếng ồn — không gián đoạn kinh doanh."
+    },
+    {
+      "title": "Bền bỉ lâu dài",
+      "description": "Chất liệu bền bỉ, chống nước, chịu nhiệt và hóa chất tẩy rửa."
+    },
+    {
+      "title": "Panel nhẹ",
+      "description": "Panel nhẹ 12.5x12.5cm — dễ xử lý, dễ cắt và lắp đặt DIY."
+    }
+  ],
+  "history": [
+    {
+      "year": "2015",
+      "title": "Thành lập ASTEE HORIE",
+      "description": "Ra mắt dòng sản phẩm tấm ốp tường trang trí cao cấp tại Việt Nam."
+    },
+    {
+      "year": "2018",
+      "title": "Ra mắt The Gold of Toilet",
+      "description": "Giới thiệu concept tấm ốp Gold & Silver phong cách Japanese Inspired."
+    },
+    {
+      "year": "2021",
+      "title": "Công nghệ Panel nhẹ",
+      "description": "Phát triển hệ thống panel 12.5x12.5cm — lắp nhanh, hoàn thiện premium."
+    },
+    {
+      "year": "2025",
+      "title": "Mở rộng ứng dụng",
+      "description": "Ứng dụng tại café, salon, spa, khách sạn, văn phòng và không gian vệ sinh."
+    }
+  ],
+  "applications": [
+    "Không gian vệ sinh",
+    "Tường café",
+    "Nội thất salon",
+    "Tường atmosphere spa",
+    "Trang trí nhà hàng",
+    "Tường điểm nhấn khách sạn",
+    "Góc làm mới văn phòng",
+    "Tường accent nội thất nhà"
+  ],
+  "designConcepts": [
+    {
+      "title": "Modern Luxury",
+      "description": "Tông tối + ánh sáng ấm"
+    },
+    {
+      "title": "Japanese Minimal",
+      "description": "Không gian sạch, thanh lịch và tinh tế"
+    },
+    {
+      "title": "Thân thiện SNS",
+      "description": "Thiết kế đẹp trên ảnh và video"
+    }
+  ],
+  "orgChart": {
+    "board": "Ban Giám đốc",
+    "sales": "Phòng Kinh doanh",
+    "salesRole": "Sales & Marketing",
+    "rd": "Phòng Kỹ thuật",
+    "rdRole": "R&D & Quality",
+    "production": "Phòng Sản xuất",
+    "productionRole": "Panel Production",
+    "install": "Phòng Lắp đặt",
+    "installRole": "Installation Team"
+  },
+  "pptSlides": [
+    {
+      "title": "Concept tấm ốp trang trí",
+      "subtitle": "Biến đổi không gian của bạn",
+      "description": "Phong cách Nhật Bản • Không khí cao cấp • Lắp đặt dễ dàng. Hoàn thiện Gold & Silver."
+    },
+    {
+      "title": "Sức mạnh Before / After",
+      "subtitle": "Một thay đổi nhỏ biến đổi toàn bộ không gian",
+      "description": "Before → After là công cụ marketing mạnh nhất."
+    },
+    {
+      "title": "Công nghệ Panel",
+      "subtitle": "Công nghệ panel nhẹ",
+      "description": "Lắp dễ • Cải tạo nhanh • Hoàn thiện cao cấp"
+    },
+    {
+      "title": "Phong cách & Ứng dụng",
+      "subtitle": "Linh hoạt cho nhiều không gian",
+      "description": "Toilet, Café, Salon, Spa, Nhà hàng, Khách sạn, Văn phòng, Nhà ở."
+    },
+    {
+      "title": "Wall Panel Timeless Gold",
+      "subtitle": "Panel nhỏ • Tác động lớn",
+      "description": "Kích thước: 12.5 x 12.5 cm. Chúng tôi không chỉ bán panel — chúng tôi tạo không khí."
+    },
+    {
+      "title": "Quy trình dự án",
+      "subtitle": "Phát triển dự án nhanh & dễ dàng",
+      "description": "5 bước: Thiết kế → Đo → Sản xuất → Lắp đặt → Styling"
+    },
+    {
+      "title": "Ứng dụng đa dạng",
+      "subtitle": "Phù hợp nhiều không gian",
+      "description": "Café, salon, spa, khách sạn, văn phòng và không gian vệ sinh."
+    },
+    {
+      "title": "Phong cách thiết kế",
+      "subtitle": "Tối giản — Sang trọng",
+      "description": "Modern Luxury, Japanese Minimal và SNS-Friendly Space."
+    },
+    {
+      "title": "Hoàn thiện cao cấp",
+      "subtitle": "Gold & Silver",
+      "description": "Hai phiên bản hoàn thiện metallic — dễ lắp, bền lâu."
+    },
+    {
+      "title": "ASTEE HORIE",
+      "subtitle": "Biến không gian thường thành trải nghiệm đáng nhớ",
+      "description": "Chúng tôi không chỉ trang trí tường — chúng tôi biến đổi cảm nhận không gian."
+    }
+  ],
+  "newsPage": {
+    "all": "Tất cả",
+    "searchPlaceholder": "Tìm bài viết...",
+    "noResults": "Không tìm thấy bài viết phù hợp."
+  },
+  "productsPage": {
+    "all": "Tất cả",
+    "searchPlaceholder": "Tìm sản phẩm...",
+    "noResults": "Không tìm thấy sản phẩm phù hợp."
+  },
+  "products": {
+    "items": [
+      {
+        "slug": "wall-panel-timeless-gold",
+        "name": "Wall Panel Timeless Gold",
+        "category": "Tấm ốp trang trí",
+        "shortDescription": "Tấm ốp vàng 12.5x12.5cm — Panel nhỏ, tác động lớn. Phong cách Japanese Inspired.",
+        "description": "Wall Panel Timeless Gold là sản phẩm chủ lực của The Gold of Toilet. Mỗi tấm 12.5x12.5cm với texture sọc dọc sang trọng, hoàn thiện vàng metallic. Ghép nhiều tấm tạo bức tường liền mạch đẹp mắt. Phù hợp café, salon, spa, khách sạn, văn phòng và không gian vệ sinh.",
+        "galleryCaptions": [
+          "Bảng mẫu hoàn thiện — Gold & Silver",
+          "Văn phòng executive — Tường điểm nhấn",
+          "Phòng khách — Sang trọng & ấm cúng",
+          "Nhà bếp — Bếp đảo cao cấp",
+          "Nhà hàng — Không gian F&B premium"
+        ],
+        "specs": [
+          {
+            "label": "Kích thước",
+            "value": "12.5 x 12.5 cm / tấm"
+          },
+          {
+            "label": "Hoàn thiện",
+            "value": "Timeless Gold — Metallic"
+          },
+          {
+            "label": "Texture",
+            "value": "Sọc dọc (vertical ribbed)"
+          },
+          {
+            "label": "Tính năng",
+            "value": "Nhẹ, chống nước, bền lâu"
+          },
+          {
+            "label": "Lắp đặt",
+            "value": "Keo chuyên dụng / DIY-friendly"
+          }
+        ]
+      },
+      {
+        "slug": "wall-panel-timeless-silver",
+        "name": "Wall Panel Timeless Silver",
+        "category": "Tấm ốp trang trí",
+        "shortDescription": "Phiên bản Silver tinh tế — hai hoàn thiện elegant cho mọi không gian.",
+        "description": "Wall Panel Timeless Silver mang vẻ đẹp tối giản, hiện đại. Phù hợp không gian cần sự tinh tế như salon, spa, văn phòng. Cùng công nghệ panel nhẹ, lắp đặt nhanh như bản Gold.",
+        "specs": [
+          {
+            "label": "Kích thước",
+            "value": "12.5 x 12.5 cm / tấm"
+          },
+          {
+            "label": "Hoàn thiện",
+            "value": "Timeless Silver — Metallic"
+          },
+          {
+            "label": "Texture",
+            "value": "Sọc dọc (vertical ribbed)"
+          },
+          {
+            "label": "Tính năng",
+            "value": "Nhẹ, chống nước, bền lâu"
+          }
+        ]
+      },
+      {
+        "slug": "panel-technology-system",
+        "name": "Hệ thống Công nghệ Panel",
+        "category": "Hệ thống panel",
+        "shortDescription": "Công nghệ panel nhẹ — Lắp dễ, cải tạo nhanh, hoàn thiện cao cấp.",
+        "description": "Hệ thống panel được thiết kế cho cải tạo thị giác nhanh chóng. Không cần xây dựng lớn, ít bụi và tiếng ồn. Lắp đặt nhanh, tối thiểu gián đoạn kinh doanh.",
+        "specs": [
+          {
+            "label": "Công nghệ",
+            "value": "Lightweight Panel Technology"
+          },
+          {
+            "label": "Lắp đặt",
+            "value": "3 bước: Vệ sinh → Keo → Gắn panel"
+          },
+          {
+            "label": "Ưu điểm",
+            "value": "Không xây dựng lớn, DIY-friendly"
+          }
+        ]
+      },
+      {
+        "slug": "led-lighting-upgrade",
+        "name": "Nâng cấp Đèn LED",
+        "category": "Phụ kiện nâng cấp",
+        "shortDescription": "Đèn LED tích hợp — tạo hiệu ứng ánh sáng premium cho bức tường panel.",
+        "description": "Nâng cấp tùy chọn LED backlight tạo hiệu ứng ánh sáng ấm, sang trọng. Kết hợp hoàn hảo với panel Gold & Silver cho không gian Modern Luxury.",
+        "specs": [
+          {
+            "label": "Loại",
+            "value": "LED strip warm white"
+          },
+          {
+            "label": "Ứng dụng",
+            "value": "Backlight panel, cove lighting"
+          }
+        ]
+      },
+      {
+        "slug": "decor-upgrade-package",
+        "name": "Gói Nâng cấp Décor",
+        "category": "Phụ kiện nâng cấp",
+        "shortDescription": "Gói nâng cấp: kệ trang trí, logo wall, aroma décor, mirror enhancement.",
+        "description": "Gói nâng cấp tùy chọn bao gồm kệ trang trí, logo wall, aroma décor và mirror enhancement — hoàn thiện không gian với chi phí cải tạo thấp.",
+        "specs": [
+          {
+            "label": "Bao gồm",
+            "value": "Shelf, Logo Wall, Aroma, Mirror"
+          },
+          {
+            "label": "Phong cách",
+            "value": "Modern Luxury / Japanese Minimal"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "items": [
+      {
+        "slug": "tu-van-thiet-ke-khong-gian",
+        "name": "Tư vấn & Thiết kế không gian",
+        "shortDescription": "Chọn phong cách và texture phù hợp — Japanese Inspired, Modern Luxury.",
+        "description": "Đội ngũ ASTEE HORIE tư vấn lựa chọn phong cách Gold/Silver, bố trí panel và ánh sáng LED phù hợp từng không gian: café, salon, spa, khách sạn, văn phòng, toilet.",
+        "process": [
+          {
+            "title": "Chọn thiết kế",
+            "description": "Chọn phong cách và texture ưa thích."
+          },
+          {
+            "title": "Đo không gian",
+            "description": "Xác nhận kích thước tường và khu vực lắp đặt."
+          },
+          {
+            "title": "Sản xuất panel",
+            "description": "Sản xuất và tùy chỉnh panel theo yêu cầu."
+          },
+          {
+            "title": "Lắp đặt",
+            "description": "Lắp đặt tại chỗ nhanh, tối thiểu gián đoạn."
+          },
+          {
+            "title": "Hoàn thiện styling",
+            "description": "Điều chỉnh ánh sáng và décor cho hiệu ứng tối ưu."
+          }
+        ]
+      },
+      {
+        "slug": "cai-tao-nhanh-cafe",
+        "name": "Cải tạo nhanh Café & F&B",
+        "shortDescription": "Before → After — biến đổi không gian F&B với panel và ánh sáng ấm.",
+        "description": "Giải pháp cải tạo nhanh cho café, nhà hàng. Tăng ấn tượng khách hàng, cải thiện hình ảnh thương hiệu và khuyến khích chia sẻ SNS.",
+        "process": [
+          {
+            "title": "Khảo sát Before",
+            "description": "Đánh giá hiện trạng không gian."
+          },
+          {
+            "title": "Thiết kế After",
+            "description": "Phương án panel + LED lighting."
+          },
+          {
+            "title": "Thi công",
+            "description": "Lắp panel trong 1-3 ngày."
+          },
+          {
+            "title": "Bàn giao",
+            "description": "Không gian mới sẵn sàng kinh doanh."
+          }
+        ]
+      },
+      {
+        "slug": "lap-dat-panel-chuyen-nghiep",
+        "name": "Lắp đặt Panel chuyên nghiệp",
+        "shortDescription": "Lắp dễ dàng — dịch vụ lắp đặt với keo chuyên dụng chuyên dụng.",
+        "description": "Lắp đặt chuyên nghiệp với quy trình 3 bước: vệ sinh bề mặt → bôi keo chuyên dụng → gắn panel và hoàn thiện ánh sáng.",
+        "process": [
+          {
+            "title": "Vệ sinh bề mặt",
+            "description": "Làm sạch tường trước khi lắp."
+          },
+          {
+            "title": "Bôi keo chuyên dụng",
+            "description": "Sử dụng keo chuyên dụng."
+          },
+          {
+            "title": "Gắn panel",
+            "description": "Lắp panel và hoàn thiện LED/décor."
+          }
+        ]
+      },
+      {
+        "slug": "giai-phap-toilet-space",
+        "name": "Giải pháp Toilet Space",
+        "shortDescription": "Panel chống ẩm, chịu hóa chất — phù hợp môi trường vệ sinh khắc nghiệt.",
+        "description": "The Gold of Toilet được thiết kế đặc biệt cho không gian vệ sinh. keo chuyên dụng vượt qua test nước nóng, độ ẩm cao và hóa chất tẩy rửa.",
+        "process": [
+          {
+            "title": "Đánh giá môi trường",
+            "description": "Kiểm tra điều kiện ẩm, nhiệt."
+          },
+          {
+            "title": "Chọn vật liệu",
+            "description": "Panel Silver/Gold ."
+          },
+          {
+            "title": "Lắp đặt & kiểm tra",
+            "description": "Đảm bảo chống nước, chống bong."
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "items": [
+      {
+        "slug": "cafe-before-after",
+        "name": "Cải tạo Café — Before / After",
+        "client": "Đối tác Café",
+        "category": "Café & F&B",
+        "description": "Cải tạo không gian café từ tường trơn sang panel vàng với LED backlight — tạo atmosphere ấm cúng, premium.",
+        "result": "Tăng ấn tượng khách hàng, cải thiện hình ảnh thương hiệu và khuyến khích khách chụp ảnh chia sẻ SNS."
+      },
+      {
+        "slug": "beauty-room-gold-panel",
+        "name": "Beauty Room — Timeless Gold",
+        "client": "Đối tác Salon",
+        "category": "Salon & Spa",
+        "description": "Lắp panel Timeless Gold cho quầy lễ tân beauty room — Panel nhỏ, tác động lớn.",
+        "result": "Không gian sạch, hiện đại, premium và độc đáo — khách hàng ấn tượng ngay từ cửa."
+      },
+      {
+        "slug": "hotel-feature-wall",
+        "name": "Tường điểm nhấn Khách sạn",
+        "client": "Đối tác Khách sạn",
+        "category": "Khách sạn",
+        "description": "Tường feature Gold panel với LED lighting cho sảnh khách sạn.",
+        "result": "Tạo điểm nhấn sang trọng, tăng giá trị thị giác với chi phí cải tạo thấp."
+      },
+      {
+        "slug": "toilet-space-upgrade",
+        "name": "Nâng cấp Toilet Space",
+        "client": "Tòa nhà thương mại",
+        "category": "Toilet Space",
+        "description": "Nâng cấp không gian vệ sinh với panel Silver và keo chuyên dụng — chịu ẩm, hóa chất.",
+        "result": "Vượt qua test môi trường khắc nghiệt — không bong, không phồng sau 7 ngày ngâm nước nóng."
+      }
+    ]
+  },
+  "news": {
+    "items": [
+      {
+        "slug": "ra-mat-decorative-wall-panel-concept",
+        "title": "Ra mắt Concept tấm ốp trang trí",
+        "excerpt": "Biến đổi không gian — Phong cách Nhật Bản, không khí cao cấp, lắp đặt dễ dàng.",
+        "content": "ASTEE HORIE chính thức giới thiệu concept The Gold of Toilet — tấm ốp tường trang trí phong cách Nhật Bản với hai hoàn thiện Gold & Silver.\n\nSản phẩm nhẹ, dễ lắp đặt, bền lâu và tạo vẻ ngoài premium. Ứng dụng linh hoạt tại café, salon, spa, nhà hàng, khách sạn, văn phòng và toilet space.\n\nCải tạo nhỏ. Ấn tượng lớn.",
+        "category": "Sản phẩm mới",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "before-after-cafe-renovation",
+        "title": "Sức mạnh Before / After — Cải tạo Café",
+        "excerpt": "Một thay đổi nhỏ có thể biến đổi toàn bộ không gian.",
+        "content": "Khách hàng ngày nay chú ý đến: Sự thoải mái, không khí, ánh sáng, trải nghiệm thị giác và thẩm mỹ bền vững.\n\nThiết kế đẹp cải thiện ngay: Ấn tượng khách hàng, hình ảnh thương hiệu, cảm giác cao cấp và trải nghiệm.\n\nBefore → After là công cụ marketing mạnh nhất của chúng tôi.",
+        "category": "Dự án",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "panel-technology-guide",
+        "title": "Công nghệ Panel nhẹ — Hướng dẫn lắp đặt",
+        "excerpt": "Tác động thị giác tối đa với thi công tối thiểu — Dễ | Nhanh | Cao cấp.",
+        "content": "Quy trình lắp đặt 3 bước:\n1. Vệ sinh bề mặt tường\n2. Bôi keo chuyên dụng keo chuyên dụng\n3. Gắn panel và hoàn thiện ánh sáng/décor\n\nƯu điểm: không xây dựng lớn, ít bụi, lắp nhanh, DIY-friendly, tối thiểu gián đoạn kinh doanh.",
+        "category": "Kiến thức",
+        "author": "Đội ngũ Kỹ thuật"
+      }
+    ]
+  },
+  "gallery": {
+    "items": [
+      {
+        "title": "Catalogue sản phẩm",
+        "description": "Toàn bộ nội dung catalogue The Gold of Toilet từ PowerPoint."
+      },
+      {
+        "title": "Quy trình & Dự án",
+        "description": "Quy trình lắp đặt, project flow và hình ảnh thực tế."
+      },
+      {
+        "title": "Kiểm định chất lượng",
+        "description": "Hình ảnh thực tế và phong cách thiết kế."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Khách hàng Café",
+      "role": "Chủ quán",
+      "company": "Đối tác Café",
+      "content": "Panel Gold với LED lighting giúp khách chụp ảnh và chia sẻ SNS giúp quán viral một cách dễ dàng hơn."
+    },
+    {
+      "name": "Khách hàng Salon",
+      "role": "Giám đốc",
+      "company": "Beauty Room",
+      "content": "Wall Panel Timeless Gold tạo ấn tượng premium ngay từ quầy lễ tân. Panel nhỏ, tác động lớn!"
+    },
+    {
+      "name": "Kỹ sư QA",
+      "role": "Phòng Kỹ thuật",
+      "company": "ASTEE HORIE",
+      "content": "Panel Silver chịu ẩm và hóa chất tốt — phù hợp môi trường toilet space khắc nghiệt."
+    }
+  ],
+  "careers": {
+    "items": [
+      {
+        "slug": "ky-su-ban-hang",
+        "title": "Kỹ sư Bán hàng",
+        "department": "Kinh doanh",
+        "location": "TP. Hồ Chí Minh",
+        "type": "Toàn thời gian",
+        "salary": "15 - 25 triệu + hoa hồng",
+        "description": "Tư vấn giải pháp tấm ốp tường và panel trang trí cho khách hàng B2B và B2C. Phát triển mối quan hệ với đại lý và chủ đầu tư.",
+        "requirements": [
+          "Tốt nghiệp ĐH trở lên, ưu tiên Xây dựng/Kiến trúc/Thiết kế",
+          "Kinh nghiệm 2+ năm vật liệu trang trí hoặc nội thất",
+          "Kỹ năng giao tiếp và thuyết trình tốt",
+          "Có xe máy, sẵn sàng đi công tác"
+        ],
+        "benefits": [
+          "Lương cứng + hoa hồng",
+          "BHXH, BHYT đầy đủ",
+          "Du lịch công ty hàng năm",
+          "Đào tạo sản phẩm chuyên sâu"
+        ]
+      },
+      {
+        "slug": "thiet-ke-san-pham",
+        "title": "Thiết kế Sản phẩm",
+        "department": "R&D",
+        "location": "Bình Dương",
+        "type": "Toàn thời gian",
+        "salary": "20 - 35 triệu",
+        "description": "Thiết kế sản phẩm panel và giải pháp trang trí mới, phối hợp kỹ thuật và marketing.",
+        "requirements": [
+          "Tốt nghiệp Thiết kế Công nghiệp hoặc tương đương",
+          "Thành thạo SolidWorks, Rhino, Keyshot",
+          "Portfolio thiết kế sản phẩm",
+          "Hiểu vật liệu trang trí và hoàn thiện"
+        ],
+        "benefits": [
+          "Môi trường sáng tạo",
+          "Lương cạnh tranh",
+          "Tham gia triển lãm nội thất",
+          "Lộ trình trưởng nhóm R&D"
+        ]
+      },
+      {
+        "slug": "ky-su-qa-qc",
+        "title": "Kỹ sư QA/QC",
+        "department": "Sản xuất",
+        "location": "Bình Dương",
+        "type": "Toàn thời gian",
+        "salary": "12 - 18 triệu",
+        "description": "Kiểm soát chất lượng panel và keo tại nhà máy, đảm bảo tuân thủ tiêu chuẩn và bộ test môi trường.",
+        "requirements": [
+          "Tốt nghiệp Kỹ sư Cơ khí/Hóa/Vật liệu",
+          "Kinh nghiệm QA/QC 1+ năm",
+          "Hiểu biết ISO 9001",
+          "Tỉ mỉ, có trách nhiệm cao"
+        ],
+        "benefits": [
+          "Ca làm việc ổn định",
+          "Phụ cấp ca đêm",
+          "Bữa trưa tại nhà máy",
+          "Đào tạo ISO nội bộ"
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "content": "ASTEE HORIE cam kết bảo mật thông tin cá nhân khách hàng. Chúng tôi chỉ thu thập thông tin cần thiết để tư vấn sản phẩm và dịch vụ. Dữ liệu không được chia sẻ với bên thứ ba ngoại trừ khi có yêu cầu pháp lý."
+  },
+  "terms": {
+    "content": "Bằng việc sử dụng website ASTEE HORIE, bạn đồng ý với các điều khoản về nội dung, bản quyền hình ảnh catalogue và thông tin liên hệ. Mọi hình ảnh sản phẩm thuộc quyền sở hữu ASTEE HORIE VN."
+  }
+}

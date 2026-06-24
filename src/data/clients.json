@@ -1,0 +1,8 @@
+[
+  { "name": "Café Partner", "logo": "/images/catalogue/slide-02/hero.png" },
+  { "name": "Salon Partner", "logo": "/images/catalogue/slide-05/hero.png" },
+  { "name": "Hotel Partner", "logo": "/images/catalogue/slide-04/hero.png" },
+  { "name": "Spa Partner", "logo": "/images/catalogue/slide-01/hero.png" },
+  { "name": "Restaurant", "logo": "/images/catalogue/slide-06/hero.png" },
+  { "name": "Office", "logo": "/images/catalogue/slide-10/hero.png" }
+]

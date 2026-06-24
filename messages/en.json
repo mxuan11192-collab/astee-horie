@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "title": "The Gold of Toilet | ASTEE HORIE VN",
+    "description": "ASTEE HORIE VN — premium decorative wall panel solutions with The Gold of Toilet. Japanese-inspired design, Gold & Silver finishes, fast installation, elevated spaces."
+  },
+  "common": {
+    "readMore": "Read more",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "contactUs": "Contact us",
+    "getQuote": "Get a quote",
+    "requestQuote": "Request Quote",
+    "callNow": "Call Now",
+    "callNowEmoji": "📞 Call Now",
+    "zaloEmoji": "💬 Zalo",
+    "requestQuoteEmoji": "📧 Request Quote",
+    "sendRequest": "Send request",
+    "sending": "Sending...",
+    "close": "Close",
+    "home": "Home",
+    "slide": "Slide",
+    "before": "Before",
+    "after": "After",
+    "catalogue": "Catalogue",
+    "downloadPdf": "Download PDF",
+    "specifications": "Specifications",
+    "relatedProducts": "Related products",
+    "share": "Share",
+    "applyNow": "Apply now",
+    "requirements": "Requirements",
+    "benefits": "Benefits",
+    "process": "Process",
+    "result": "Result",
+    "client": "Client",
+    "duration": "Duration",
+    "category": "Category",
+    "allRights": "All rights reserved.",
+    "designedBy": "Designed by The Gold of Toilet Team"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "services": "Services",
+    "projects": "Projects",
+    "news": "News",
+    "gallery": "Gallery",
+    "careers": "Careers",
+    "contact": "Contact"
+  },
+  "footer": {
+    "quickLinks": "Quick links",
+    "policies": "Policies",
+    "privacy": "Privacy policy",
+    "terms": "Terms of use",
+    "contactTitle": "Contact"
+  },
+  "company": {
+    "name": "ASTEE HORIE VN",
+    "productLine": "The Gold of Toilet",
+    "tagline": "Transform your space — Decorative wall panel concept",
+    "description": "ASTEE HORIE VN delivers premium decorative wall panel solutions with The Gold of Toilet — Japanese-inspired design in Gold & Silver finishes. Lightweight panel technology, rapid installation, and a refined premium look. We do more than sell panels — we create memorable spaces.",
+    "vision": "Turn ordinary spaces into memorable experiences — stronger impressions, better atmosphere, and greater brand value.",
+    "mission": "Provide lightweight, easy-to-install decorative wall panels with premium finishes — enabling fast spatial upgrades at optimized cost.",
+    "workingHours": "Mon – Sat: 8:00 AM – 5:30 PM",
+    "address": "Lot B-2.5, D1 Street, Dong An 2 Industrial Park, Binh Duong Ward, Ho Chi Minh City",
+    "founded": "2015"
+  },
+  "home": {
+    "hero": {
+      "badge": "The Gold of Toilet — ASTEE HORIE",
+      "title": "Transform your",
+      "titleHighlight": "space",
+      "subtitle": "Transform your space — Decorative wall panel concept",
+      "description": "Japanese inspired • Premium atmosphere • Easy installation — Gold & Silver finishes",
+      "viewProducts": "View products",
+      "viewCatalogue": "View catalogue",
+      "imageAlt": "Gold panel finishing line in the factory — ASTEE HORIE"
+    },
+    "intro": {
+      "subtitle": "About us"
+    },
+    "products": {
+      "subtitle": "Products",
+      "title": "Featured products",
+      "description": "The Gold of Toilet — premium decorative panels with lightweight technology"
+    },
+    "whyUs": {
+      "subtitle": "Why choose us",
+      "title": "Why ASTEE HORIE",
+      "description": "Fast visual renovation — small renovation, big impression"
+    },
+    "catalogue": {
+      "subtitle": "Catalogue",
+      "title": "The Gold of Toilet — Catalogue content",
+      "description": "Separate high-resolution images extracted from PowerPoint — each photo displayed clearly per slide"
+    },
+    "stats": {
+      "subtitle": "By the numbers",
+      "title": "ASTEE HORIE in numbers"
+    },
+    "clients": {
+      "subtitle": "Partners",
+      "title": "Clients & partners"
+    },
+    "testimonials": {
+      "subtitle": "Testimonials",
+      "title": "What our clients say"
+    },
+    "beforeAfter": {
+      "subtitle": "Before / After",
+      "title": "The power of before → after",
+      "description": "One small change can transform an entire space — our strongest marketing tool."
+    },
+    "contact": {
+      "subtitle": "Contact",
+      "title": "Quick contact",
+      "description": "Leave your details and we will respond within 24 hours",
+      "address": "Address",
+      "hotline": "Hotline",
+      "email": "Email"
+    },
+    "map": {
+      "title": "Office location"
+    }
+  },
+  "applicationForm": {
+    "title": "Apply for",
+    "coverLetter": "Cover letter",
+    "uploadCv": "Upload CV (PDF, DOC — max 5MB)",
+    "submit": "Submit application",
+    "success": "Your application was submitted successfully!"
+  },
+  "quoteForm": {
+    "title": "CONTACT US",
+    "description": "Send us your requirements and our team will contact you with the most suitable solution.",
+    "labels": {
+      "name": "Họ và tên / Full Name / お名前 *",
+      "company": "Công ty / Company / 会社名",
+      "country": "Quốc gia / Country / 国",
+      "phone": "Số điện thoại / Phone Number / 電話番号 *",
+      "email": "Email *",
+      "projectType": "Loại công trình / Project Type",
+      "area": "Diện tích dự kiến (m²)",
+      "quantity": "Số lượng dự kiến",
+      "colors": "Màu sắc quan tâm",
+      "budget": "Ngân sách dự kiến",
+      "timeline": "Thời gian triển khai",
+      "requirements": "Nội dung yêu cầu"
+    },
+    "requirementsPlaceholder": "Mô tả nhu cầu, hình ảnh hoặc bản vẽ đính kèm.",
+    "uploadLabel": "Attachments",
+    "uploadTypes": "PDF · JPG · PNG · AutoCAD File · ZIP",
+    "uploadMaxSize": "Max file size: 20MB",
+    "uploadChoose": "Choose files to attach",
+    "submit": "GET QUOTATION",
+    "sending": "Sending...",
+    "close": "Close",
+    "successTitle": "Request submitted",
+    "successMessage": "Thank you for your inquiry.\nOur team will contact you within 24 business hours.",
+    "error": "Something went wrong. Please call ",
+    "errorMaxSize": "Total file size exceeds 20MB.",
+    "errorFileType": "Unsupported file format.",
+    "projectTypes": {
+      "cafe": "Cafe",
+      "restaurant": "Restaurant",
+      "hair_salon": "Hair Salon",
+      "spa": "Spa",
+      "hotel": "Hotel",
+      "office": "Office",
+      "retail_store": "Retail Store",
+      "residential": "Residential",
+      "other": "Other"
+    }
+  },
+  "form": {
+    "title": "Send a message",
+    "quoteTitle": "Request a quote",
+    "name": "Full name *",
+    "phone": "Phone number *",
+    "email": "Email *",
+    "product": "Product of interest",
+    "message": "Message *",
+    "success": "Thank you! We will contact you within 24 hours.",
+    "error": "Something went wrong. Please call our hotline."
+  },
+  "pages": {
+    "about": {
+      "title": "About us",
+      "pageHeading": "About ASTEE HORIE VN",
+      "subtitle": "Creating value through Japanese technology",
+      "aboutUsHeading": "About Us",
+      "introP1": "ASTEE HORIE VN is a 100% Japanese-owned company specializing in surface treatment solutions and product finishing for the electronics, automotive, household, and supporting industries.",
+      "introP2": "With advanced technology from Japan, a strict quality management system, and an experienced technical team, ASTEE HORIE VN is committed to delivering high-quality products with superior precision that meet international standards.",
+      "introP3": "We continuously innovate our technology and enhance production capabilities to create sustainable value for customers and partners.",
+      "productHighlightTitle": "Featured product — Decorative wall panels",
+      "productHighlightP1": "Alongside our core manufacturing operations, ASTEE HORIE VN develops modern interior decoration solutions with a premium line of decorative wall panels. We deliver refined, elegant, and easy-to-apply designs that elevate living and commercial spaces.",
+      "productHighlightP2": "Our decorative wall panels offer a fast, cost-effective way to renovate and refresh any space. With contemporary design and outstanding quality, they are ideal for homes, offices, hair salons, restaurants, hotels, and retail stores.",
+      "advantagesTitle": "Key advantages",
+      "advantages": [
+        "Premium, modern, and elegant design",
+        "Easy installation, maintenance, and replacement",
+        "Rapid space transformation at optimized cost",
+        "Durable materials with long-lasting aesthetics",
+        "Suitable for diverse styles and interior settings"
+      ],
+      "closingTagline": "ASTEE HORIE VN — Japanese technology that elevates spaces and creates lasting value.",
+      "description": "100% Japanese-owned — surface treatment, finishing, and premium decorative wall panels",
+      "visionTitle": "Vision",
+      "missionTitle": "Mission",
+      "valuesTitle": "Core values",
+      "historyTitle": "Our history",
+      "applicationsTitle": "Applications",
+      "designTitle": "Design concepts",
+      "orgTitle": "Organization"
+    },
+    "products": {
+      "title": "Products",
+      "description": "The Gold of Toilet — Gold & Silver wall panels, lightweight technology, adhesive"
+    },
+    "services": {
+      "title": "Services",
+      "description": "Design consulting, rapid renovation, professional installation, and toilet space solutions"
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Real projects — before/after, café, salon, hotel, and toilet space",
+      "projectDesc": "Project description",
+      "resultTitle": "Results achieved"
+    },
+    "news": {
+      "title": "News",
+      "description": "News and insights on The Gold of Toilet, panel technology, and specialized adhesive"
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Catalogue images, process photos, and quality testing",
+      "catalogueTitle": "ASTEE HORIE catalogue"
+    },
+    "careers": {
+      "title": "Careers",
+      "description": "Career opportunities at ASTEE HORIE VN"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "We are always ready to support you",
+      "mapTitle": "Google Maps"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "ASTEE HORIE customer privacy policy"
+    },
+    "terms": {
+      "title": "Terms of use",
+      "description": "ASTEE HORIE website terms of use"
+    }
+  },
+  "whyChooseUs": [
+    {
+      "title": "Lightweight",
+      "description": "12.5×12.5 cm panels — easy to handle and install."
+    },
+    {
+      "title": "Easy installation",
+      "description": "Fast fit-out that saves time and cost."
+    },
+    {
+      "title": "Durable",
+      "description": "Premium materials built to last."
+    },
+    {
+      "title": "Premium look",
+      "description": "Elevate every space with a refined aesthetic."
+    },
+    {
+      "title": "Water resistant",
+      "description": "Ideal for toilet spaces and spas."
+    },
+    {
+      "title": "Social-ready",
+      "description": "Designed to look stunning in photos and video."
+    }
+  ],
+  "stats": [
+    {
+      "value": "10",
+      "label": "Catalogue slides",
+      "suffix": "+"
+    },
+    {
+      "value": "12.5",
+      "label": "Panel size",
+      "suffix": " cm"
+    },
+    {
+      "value": "8",
+      "label": "Space applications",
+      "suffix": "+"
+    },
+    {
+      "value": "100",
+      "label": "Environmental tests passed",
+      "suffix": "%"
+    }
+  ],
+  "coreValues": [
+    {
+      "title": "Premium look & feel",
+      "description": "Elevate spaces with a luxurious, modern, distinctive finish."
+    },
+    {
+      "title": "Easy installation",
+      "description": "Fast fit-out with minimal dust, noise, and business disruption."
+    },
+    {
+      "title": "Durable & long-lasting",
+      "description": "Resistant to water, heat, and cleaning chemicals."
+    },
+    {
+      "title": "Lightweight panels",
+      "description": "12.5×12.5 cm panels — easy to cut and DIY-friendly."
+    }
+  ],
+  "history": [
+    {
+      "year": "2015",
+      "title": "ASTEE HORIE founded",
+      "description": "Launched premium decorative wall panels in Vietnam."
+    },
+    {
+      "year": "2018",
+      "title": "The Gold of Toilet launched",
+      "description": "Introduced Japanese-inspired Gold & Silver panel concept."
+    },
+    {
+      "year": "2021",
+      "title": "Lightweight panel technology",
+      "description": "Developed 12.5×12.5 cm system — fast install, premium finish."
+    },
+    {
+      "year": "2025",
+      "title": "Expanded applications",
+      "description": "Deployed across café, salon, spa, hotel, office, and restroom spaces."
+    }
+  ],
+  "applications": [
+    "Restroom spaces",
+    "Café walls",
+    "Salon interiors",
+    "Spa atmosphere walls",
+    "Restaurant décor",
+    "Hotel feature walls",
+    "Office refresh corners",
+    "Residential accent walls"
+  ],
+  "designConcepts": [
+    {
+      "title": "Modern luxury",
+      "description": "Dark tones with warm lighting"
+    },
+    {
+      "title": "Japanese minimal",
+      "description": "Clean, calm, elegant atmosphere"
+    },
+    {
+      "title": "Social-friendly",
+      "description": "Photogenic for photos and video"
+    }
+  ],
+  "orgChart": {
+    "board": "Board of directors",
+    "sales": "Sales department",
+    "salesRole": "Sales & marketing",
+    "rd": "Engineering department",
+    "rdRole": "R&D & quality",
+    "production": "Production department",
+    "productionRole": "Panel production",
+    "install": "Installation department",
+    "installRole": "Installation team"
+  },
+  "pptSlides": [
+    {
+      "title": "Decorative wall panel concept",
+      "subtitle": "Transform your space",
+      "description": "Japanese inspired • Premium atmosphere • Easy installation. Gold & Silver finishes."
+    },
+    {
+      "title": "The power of before / after",
+      "subtitle": "One small change can transform the entire space",
+      "description": "Before → after is our most powerful marketing tool."
+    },
+    {
+      "title": "Panel technology",
+      "subtitle": "Lightweight panel technology",
+      "description": "Easy installation • Fast renovation • Premium finish"
+    },
+    {
+      "title": "Design style & applications",
+      "subtitle": "Flexible for many spaces",
+      "description": "Restroom, café, salon, spa, restaurant, hotel, office, home."
+    },
+    {
+      "title": "Wall panel timeless gold",
+      "subtitle": "Small panel • big impact",
+      "description": "Size: 12.5 × 12.5 cm. We do not just sell panels — we create atmosphere."
+    },
+    {
+      "title": "Project flow",
+      "subtitle": "Fast & easy project delivery",
+      "description": "5 steps: design → measure → produce → install → style"
+    },
+    {
+      "title": "Flexible applications",
+      "subtitle": "Many spaces",
+      "description": "Café, salon, spa, hotel, office, and restroom spaces."
+    },
+    {
+      "title": "Design styles",
+      "subtitle": "Minimal — Luxury",
+      "description": "Modern Luxury, Japanese Minimal, and SNS-friendly spaces."
+    },
+    {
+      "title": "Premium finish",
+      "subtitle": "Gold & Silver",
+      "description": "Two metallic finishes — easy install, long-lasting."
+    },
+    {
+      "title": "ASTEE HORIE",
+      "subtitle": "Transform ordinary spaces into memorable experiences",
+      "description": "We do not just decorate walls — we transform how spaces feel."
+    }
+  ],
+  "newsPage": {
+    "all": "All",
+    "searchPlaceholder": "Search articles...",
+    "noResults": "No matching articles found."
+  },
+  "productsPage": {
+    "all": "All",
+    "searchPlaceholder": "Search products...",
+    "noResults": "No matching products found."
+  },
+  "products": {
+    "items": [
+      {
+        "slug": "wall-panel-timeless-gold",
+        "name": "Wall Panel Timeless Gold",
+        "category": "Decorative panels",
+        "shortDescription": "Gold panel 12.5×12.5 cm — small panel, big impact. Japanese-inspired style.",
+        "description": "Wall Panel Timeless Gold is the flagship of The Gold of Toilet. Each 12.5×12.5 cm tile features elegant vertical ribbing and metallic gold finish. Multiple tiles create a seamless premium wall. Ideal for cafés, salons, spas, hotels, offices, and restrooms.",
+        "galleryCaptions": [
+          "Finish samples — Gold & Silver",
+          "Executive office — Feature wall",
+          "Living room — Warm luxury",
+          "Kitchen — Premium island space",
+          "Restaurant — F&B atmosphere"
+        ],
+        "specs": [
+          {
+            "label": "Size",
+            "value": "12.5 × 12.5 cm per tile"
+          },
+          {
+            "label": "Finish",
+            "value": "Timeless Gold — metallic"
+          },
+          {
+            "label": "Texture",
+            "value": "Vertical ribbed pattern"
+          },
+          {
+            "label": "Features",
+            "value": "Lightweight, water resistant, durable"
+          },
+          {
+            "label": "Installation",
+            "value": "Specialty adhesive / DIY-friendly"
+          }
+        ]
+      },
+      {
+        "slug": "wall-panel-timeless-silver",
+        "name": "Wall Panel Timeless Silver",
+        "category": "Decorative panels",
+        "shortDescription": "Refined silver finish — two elegant options for every space.",
+        "description": "Wall Panel Timeless Silver offers a minimalist, modern aesthetic for salons, spas, and offices. Same lightweight technology and fast installation as Gold.",
+        "specs": [
+          {
+            "label": "Size",
+            "value": "12.5 × 12.5 cm per tile"
+          },
+          {
+            "label": "Finish",
+            "value": "Timeless Silver — metallic"
+          },
+          {
+            "label": "Texture",
+            "value": "Vertical ribbed pattern"
+          },
+          {
+            "label": "Features",
+            "value": "Lightweight, water resistant, durable"
+          }
+        ]
+      },
+      {
+        "slug": "panel-technology-system",
+        "name": "Panel technology system",
+        "category": "Panel systems",
+        "shortDescription": "Lightweight panel technology — easy, fast, premium.",
+        "description": "Designed for rapid visual renovation without major construction, minimal dust and noise, and minimal business disruption.",
+        "specs": [
+          {
+            "label": "Technology",
+            "value": "Lightweight panel technology"
+          },
+          {
+            "label": "Installation",
+            "value": "3 steps: clean → adhesive → mount"
+          },
+          {
+            "label": "Advantages",
+            "value": "No heavy construction, DIY-friendly"
+          }
+        ]
+      },
+      {
+        "slug": "led-lighting-upgrade",
+        "name": "LED lighting upgrade",
+        "category": "Upgrade accessories",
+        "shortDescription": "Integrated LED — premium lighting effects for panel walls.",
+        "description": "Optional warm LED backlight for a luxurious ambiance. Pairs perfectly with Gold & Silver panels in modern luxury interiors.",
+        "specs": [
+          {
+            "label": "Type",
+            "value": "LED strip warm white"
+          },
+          {
+            "label": "Application",
+            "value": "Panel backlight, cove lighting"
+          }
+        ]
+      },
+      {
+        "slug": "decor-upgrade-package",
+        "name": "Décor upgrade package",
+        "category": "Upgrade accessories",
+        "shortDescription": "Shelving, logo wall, aroma décor, mirror enhancement.",
+        "description": "Optional upgrade package to complete the space at low renovation cost.",
+        "specs": [
+          {
+            "label": "Includes",
+            "value": "Shelf, logo wall, aroma, mirror"
+          },
+          {
+            "label": "Style",
+            "value": "Modern luxury / Japanese minimal"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "items": [
+      {
+        "slug": "tu-van-thiet-ke-khong-gian",
+        "name": "Space design consulting",
+        "shortDescription": "Choose the right style and texture — Japanese inspired, modern luxury.",
+        "description": "ASTEE HORIE advises on Gold/Silver selection, panel layout, and LED lighting for cafés, salons, spas, hotels, offices, and restrooms.",
+        "process": [
+          {
+            "title": "Design selection",
+            "description": "Choose preferred style and texture."
+          },
+          {
+            "title": "Space measurement",
+            "description": "Confirm wall dimensions and install zones."
+          },
+          {
+            "title": "Panel production",
+            "description": "Produce and customize panels to spec."
+          },
+          {
+            "title": "Installation",
+            "description": "On-site install with minimal disruption."
+          },
+          {
+            "title": "Final styling",
+            "description": "Optimize lighting and décor."
+          }
+        ]
+      },
+      {
+        "slug": "cai-tao-nhanh-cafe",
+        "name": "Fast café & F&B renovation",
+        "shortDescription": "Before → after — transform F&B spaces with panels and warm lighting.",
+        "description": "Rapid renovation for cafés and restaurants. Stronger guest impressions, better brand image, and more social sharing.",
+        "process": [
+          {
+            "title": "Before survey",
+            "description": "Assess current space condition."
+          },
+          {
+            "title": "After design",
+            "description": "Panel + LED lighting proposal."
+          },
+          {
+            "title": "Installation",
+            "description": "Panel install in 1–3 days."
+          },
+          {
+            "title": "Handover",
+            "description": "Ready for business."
+          }
+        ]
+      },
+      {
+        "slug": "lap-dat-panel-chuyen-nghiep",
+        "name": "Professional panel installation",
+        "shortDescription": "Easy to install — professional service with .",
+        "description": "3-step process: surface prep → → panel mount and lighting finish.",
+        "process": [
+          {
+            "title": "Surface prep",
+            "description": "Clean walls before installation."
+          },
+          {
+            "title": "Apply adhesive",
+            "description": "Use ."
+          },
+          {
+            "title": "Mount panels",
+            "description": "Install panels and finish LED/décor."
+          }
+        ]
+      },
+      {
+        "slug": "giai-phap-toilet-space",
+        "name": "Restroom space solutions",
+        "shortDescription": "Moisture and chemical resistant panels for demanding environments.",
+        "description": "The Gold of Toilet is engineered for restrooms. passes hot water, humidity, and chemical tests.",
+        "process": [
+          {
+            "title": "Environment assessment",
+            "description": "Check moisture and heat conditions."
+          },
+          {
+            "title": "Material selection",
+            "description": "Silver/Gold panels + adhesive."
+          },
+          {
+            "title": "Install & inspect",
+            "description": "Ensure water resistance and adhesion."
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "items": [
+      {
+        "slug": "cafe-before-after",
+        "name": "Café renovation — before / after",
+        "client": "Café partner",
+        "category": "Café & F&B",
+        "description": "Transformed a plain café wall into gold panels with LED backlight — warm, premium atmosphere.",
+        "result": "Stronger guest impressions, improved brand image, and more social sharing."
+      },
+      {
+        "slug": "beauty-room-gold-panel",
+        "name": "Beauty room — timeless gold",
+        "client": "Salon partner",
+        "category": "Salon & spa",
+        "description": "Timeless Gold panels at the beauty reception — small panel, big impact.",
+        "result": "Clean, modern, premium first impression at the entrance."
+      },
+      {
+        "slug": "hotel-feature-wall",
+        "name": "Hotel feature wall",
+        "client": "Hotel partner",
+        "category": "Hotels",
+        "description": "Gold feature wall with LED lighting in hotel lobby.",
+        "result": "Luxurious focal point with low renovation cost."
+      },
+      {
+        "slug": "toilet-space-upgrade",
+        "name": "Restroom space upgrade",
+        "client": "Commercial building",
+        "category": "Restroom space",
+        "description": "Silver panels with — moisture and chemical resistant.",
+        "result": "Passed harsh environment tests — no peeling after 7 days in hot water."
+      }
+    ]
+  },
+  "news": {
+    "items": [
+      {
+        "slug": "ra-mat-decorative-wall-panel-concept",
+        "title": "Launch: decorative wall panel concept",
+        "excerpt": "Transform your space — Japanese inspired, premium atmosphere, easy installation.",
+        "content": "ASTEE HORIE officially introduces The Gold of Toilet — Japanese-inspired decorative wall panels in Gold & Silver.\n\nLightweight, easy to install, durable, and premium. Ideal for cafés, salons, spas, restaurants, hotels, offices, and restrooms.\n\nSmall renovation. Big impression.",
+        "category": "New product",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "before-after-cafe-renovation",
+        "title": "Before / after power — café renovation",
+        "excerpt": "One small change can transform an entire space.",
+        "content": "Today's customers value comfort, atmosphere, lighting, visual experience, and lasting aesthetics.\n\nGood design improves customer impression, brand image, premium feel, and experience.\n\nBefore → after is our strongest marketing tool.",
+        "category": "Projects",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "panel-technology-guide",
+        "title": "Lightweight panel technology — installation guide",
+        "excerpt": "Maximum visual impact with minimal construction — easy, fast, premium.",
+        "content": "3-step installation:\n1. Clean wall surface\n2. Apply keo chuyên dụng\n3. Mount panels and finish lighting/décor\n\nAdvantages: no major construction, low dust, fast install, DIY-friendly, minimal business disruption.",
+        "category": "Knowledge",
+        "author": "Technical team"
+      }
+    ]
+  },
+  "gallery": {
+    "items": [
+      {
+        "title": "Product catalogue",
+        "description": "Full The Gold of Toilet catalogue from PowerPoint."
+      },
+      {
+        "title": "Process & projects",
+        "description": "Installation process, project flow, and site photos."
+      },
+      {
+        "title": "Quality certification",
+        "description": "Real project images and design styles."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Café client",
+      "role": "Owner",
+      "company": "Café partner",
+      "content": "Gold panels with LED lighting help guests take photos and share on social media, making it easier for the café to go viral."
+    },
+    {
+      "name": "Salon client",
+      "role": "Director",
+      "company": "Beauty room",
+      "content": "Timeless Gold panels create a premium impression at reception. Small panel, big impact!"
+    },
+    {
+      "name": "QA engineer",
+      "role": "Engineering",
+      "company": "ASTEE HORIE",
+      "content": "Silver panels resist moisture and chemicals — ideal for restroom environments."
+    }
+  ],
+  "careers": {
+    "items": [
+      {
+        "slug": "ky-su-ban-hang",
+        "title": "Sales engineer",
+        "department": "Sales",
+        "location": "Ho Chi Minh City",
+        "type": "Full-time",
+        "salary": "15–25M VND + commission",
+        "description": "Advise on decorative wall panel solutions for B2B and B2C clients. Develop dealer and investor relationships.",
+        "requirements": [
+          "University degree; construction/architecture/design preferred",
+          "2+ years in décor materials or interiors",
+          "Strong communication and presentation",
+          "Motorcycle; willing to travel"
+        ],
+        "benefits": [
+          "Base salary + commission",
+          "Full social insurance",
+          "Annual company trip",
+          "In-depth product training"
+        ]
+      },
+      {
+        "slug": "thiet-ke-san-pham",
+        "title": "Product designer",
+        "department": "R&D",
+        "location": "Binh Duong",
+        "type": "Full-time",
+        "salary": "20–35M VND",
+        "description": "Design new panel products and décor solutions with engineering and marketing.",
+        "requirements": [
+          "Industrial design degree or equivalent",
+          "SolidWorks, Rhino, Keyshot",
+          "Product design portfolio",
+          "Knowledge of décor materials and finishes"
+        ],
+        "benefits": [
+          "Creative environment",
+          "Competitive salary",
+          "Interior exhibitions",
+          "R&D team lead path"
+        ]
+      },
+      {
+        "slug": "ky-su-qa-qc",
+        "title": "QA/QC engineer",
+        "department": "Production",
+        "location": "Binh Duong",
+        "type": "Full-time",
+        "salary": "12–18M VND",
+        "description": "Quality control for panels and adhesive at the factory, ensuring standards and environmental test compliance.",
+        "requirements": [
+          "Degree in mechanical/chemical/materials engineering",
+          "1+ years QA/QC experience",
+          "ISO 9001 knowledge",
+          "Detail-oriented and responsible"
+        ],
+        "benefits": [
+          "Stable shifts",
+          "Night shift allowance",
+          "Factory lunch",
+          "Internal ISO training"
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "content": "ASTEE HORIE is committed to protecting your personal information. We collect only what is needed to advise on products and services. Data is not shared with third parties except when required by law."
+  },
+  "terms": {
+    "content": "By using the ASTEE HORIE website, you agree to our terms on content, catalogue image rights, and contact information. All product images are owned by ASTEE HORIE VN."
+  }
+}

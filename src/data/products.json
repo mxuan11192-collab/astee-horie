@@ -1,0 +1,107 @@
+[
+  {
+    "id": "1",
+    "slug": "wall-panel-timeless-gold",
+    "name": "Wall Panel Timeless Gold",
+    "category": "Tấm ốp trang trí",
+    "shortDescription": "Tấm ốp vàng 12.5x12.5cm — Small Panel, Big Impact. Phong cách Japanese Inspired.",
+    "description": "Wall Panel Timeless Gold là sản phẩm chủ lực của The Gold of Toilet. Mỗi tấm 12.5x12.5cm với texture sọc dọc sang trọng, hoàn thiện vàng metallic. Ghép nhiều tấm tạo bức tường liền mạch đẹp mắt. Phù hợp café, salon, spa, khách sạn, văn phòng và không gian vệ sinh.",
+    "image": "/images/products/wall-panel-timeless-gold-panels.png",
+    "images": [
+      "/images/products/wall-panel-timeless-gold-panels.png",
+      "/images/products/gold/application-office.png",
+      "/images/products/gold/application-living-room.png",
+      "/images/products/gold/application-kitchen.png",
+      "/images/products/gold/application-restaurant.png"
+    ],
+    "specs": [
+      { "label": "Kích thước", "value": "12.5 x 12.5 cm / tấm" },
+      { "label": "Hoàn thiện", "value": "Timeless Gold — Metallic" },
+      { "label": "Texture", "value": "Vertical ribbed pattern" },
+      { "label": "Tính năng", "value": "Nhẹ, chống nước, bền lâu" },
+      { "label": "Lắp đặt", "value": "Keo chuyên dụng / DIY-friendly" }
+    ],
+    "pdfUrl": "/documents/gold-premium-catalog.pdf",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "slug": "wall-panel-timeless-silver",
+    "name": "Wall Panel Timeless Silver",
+    "category": "Tấm ốp trang trí",
+    "shortDescription": "Phiên bản Silver tinh tế — hai hoàn thiện elegant cho mọi không gian.",
+    "description": "Wall Panel Timeless Silver mang vẻ đẹp tối giản, hiện đại. Phù hợp không gian cần sự tinh tế như salon, spa, văn phòng. Cùng công nghệ panel nhẹ, lắp đặt nhanh như bản Gold.",
+    "image": "/images/products/wall-panel-timeless-silver-salon.png",
+    "images": [
+      "/images/products/wall-panel-timeless-silver-salon.png",
+      "/images/catalogue/slide-01/01.png"
+    ],
+    "specs": [
+      { "label": "Kích thước", "value": "12.5 x 12.5 cm / tấm" },
+      { "label": "Hoàn thiện", "value": "Timeless Silver — Metallic" },
+      { "label": "Texture", "value": "Vertical ribbed pattern" },
+      { "label": "Tính năng", "value": "Nhẹ, chống nước, bền lâu" }
+    ],
+    "pdfUrl": "/documents/gold-marble-catalog.pdf",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "slug": "panel-technology-system",
+    "name": "Panel Technology System",
+    "category": "Hệ thống panel",
+    "shortDescription": "Công nghệ panel nhẹ — Easy Installation, Fast Renovation, Premium Finish.",
+    "description": "Hệ thống panel được thiết kế cho cải tạo thị giác nhanh chóng. Không cần xây dựng lớn, ít bụi và tiếng ồn. Lắp đặt nhanh, tối thiểu gián đoạn kinh doanh.",
+    "image": "/images/products/panel-technology-before-after.png",
+    "images": [
+      "/images/products/panel-technology-before-after.png",
+      "/images/catalogue/slide-03/01.png"
+    ],
+    "specs": [
+      { "label": "Công nghệ", "value": "Lightweight Panel Technology" },
+      { "label": "Lắp đặt", "value": "3 bước: Vệ sinh → Keo → Gắn panel" },
+      { "label": "Ưu điểm", "value": "Không xây dựng lớn, DIY-friendly" }
+    ],
+    "pdfUrl": "/documents/gold-rain-catalog.pdf",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "slug": "led-lighting-upgrade",
+    "name": "LED Lighting Upgrade",
+    "category": "Phụ kiện nâng cấp",
+    "shortDescription": "Đèn LED tích hợp — tạo hiệu ứng ánh sáng premium cho bức tường panel.",
+    "description": "Nâng cấp tùy chọn LED backlight tạo hiệu ứng ánh sáng ấm, sang trọng. Kết hợp hoàn hảo với panel Gold & Silver cho không gian Modern Luxury.",
+    "image": "/images/catalogue/slide-04/02.png",
+    "images": [
+      "/images/catalogue/slide-04/02.png",
+      "/images/catalogue/slide-04/03.png",
+      "/images/catalogue/slide-02/hero.png"
+    ],
+    "specs": [
+      { "label": "Loại", "value": "LED strip warm white" },
+      { "label": "Ứng dụng", "value": "Backlight panel, cove lighting" }
+    ],
+    "pdfUrl": "/documents/gold-spa-catalog.pdf",
+    "featured": false
+  },
+  {
+    "id": "5",
+    "slug": "decor-upgrade-package",
+    "name": "Decor Upgrade Package",
+    "category": "Phụ kiện nâng cấp",
+    "shortDescription": "Gói nâng cấp: kệ trang trí, logo wall, aroma décor, mirror enhancement.",
+    "description": "Gói nâng cấp tùy chọn bao gồm kệ trang trí, logo wall, aroma décor và mirror enhancement — hoàn thiện không gian với chi phí cải tạo thấp.",
+    "image": "/images/catalogue/slide-04/04.png",
+    "images": [
+      "/images/catalogue/slide-04/04.png",
+      "/images/catalogue/slide-06/hero.png"
+    ],
+    "specs": [
+      { "label": "Bao gồm", "value": "Shelf, Logo Wall, Aroma, Mirror" },
+      { "label": "Phong cách", "value": "Modern Luxury / Japanese Minimal" }
+    ],
+    "pdfUrl": "/documents/gold-access-catalog.pdf",
+    "featured": false
+  }
+]

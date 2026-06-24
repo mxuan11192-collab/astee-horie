@@ -1,0 +1,98 @@
+{
+  "name": "ASTEE HORIE VN",
+  "productLine": "The Gold of Toilet",
+  "tagline": "Transform Your Space — Decorative Wall Panel Concept",
+  "description": "ASTEE HORIE VN chuyên cung cấp giải pháp tấm ốp tường trang trí cao cấp The Gold of Toilet — phong cách Japanese Inspired với hai phiên bản Gold & Silver. Công nghệ panel nhẹ, lắp đặt nhanh, hoàn thiện premium. Chúng tôi không chỉ bán tấm ốp — chúng tôi tạo nên không gian đáng nhớ.",
+  "founded": "2015",
+  "vision": "Biến mọi không gian thông thường thành trải nghiệm đáng nhớ — tạo ấn tượng mạnh, không khí tốt hơn và giá trị thương hiệu cao hơn.",
+  "mission": "Cung cấp giải pháp tấm ốp tường trang trí nhẹ, lắp đặt dễ dàng, hoàn thiện cao cấp — giúp cải tạo không gian nhanh chóng với chi phí tối ưu.",
+  "coreValues": [
+    {
+      "title": "Premium Look & Feel",
+      "description": "Nâng tầm không gian với vẻ ngoài sang trọng, hiện đại và độc đáo.",
+      "icon": "Sparkles"
+    },
+    {
+      "title": "Easy Installation",
+      "description": "Lắp đặt nhanh, ít bụi, ít tiếng ồn — không gián đoạn kinh doanh.",
+      "icon": "Wrench"
+    },
+    {
+      "title": "Durable & Long-lasting",
+      "description": "Chất liệu bền bỉ, chống nước, chịu nhiệt và hóa chất tẩy rửa.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "title": "Lightweight Panel",
+      "description": "Panel nhẹ 12.5x12.5cm — dễ xử lý, dễ cắt và lắp đặt DIY.",
+      "icon": "Feather"
+    }
+  ],
+  "history": [
+    {
+      "year": "2015",
+      "title": "Thành lập ASTEE HORIE",
+      "description": "Ra mắt dòng sản phẩm tấm ốp tường trang trí cao cấp tại Việt Nam."
+    },
+    {
+      "year": "2018",
+      "title": "Ra mắt The Gold of Toilet",
+      "description": "Giới thiệu concept tấm ốp Gold & Silver phong cách Japanese Inspired."
+    },
+    {
+      "year": "2021",
+      "title": "Công nghệ Panel nhẹ",
+      "description": "Phát triển hệ thống panel 12.5x12.5cm — lắp nhanh, hoàn thiện premium."
+    },
+    {
+      "year": "2025",
+      "title": "Mở rộng ứng dụng",
+      "description": "Ứng dụng tại café, salon, spa, khách sạn, văn phòng và không gian vệ sinh."
+    }
+  ],
+  "contact": {
+    "address": "Lô B-2.5, Đường D1, KCN Đồng An 2, Phường Bình Dương, TP. Hồ Chí Minh",
+    "email": "ahvn-marketing@astee-horie.vn",
+    "hotline": "02743589667",
+    "hotlineDisplay": "0274 3589 667",
+    "zalo": "https://zalo.me/0908603644",
+    "zaloDisplay": "0908603644",
+    "facebook": "https://facebook.com/asteehorie",
+    "messenger": "https://m.me/asteehorie",
+    "mapEmbed": "https://maps.google.com/maps?q=11.102137,106.677889&hl=vi&z=17&output=embed",
+    "workingHours": "Thứ 2 - Thứ 7: 8:00 - 17:30"
+  },
+  "social": [
+    { "name": "Facebook", "url": "https://facebook.com/asteehorie", "icon": "Facebook" },
+    { "name": "Zalo", "url": "https://zalo.me/0908603644", "icon": "MessageCircle" },
+    { "name": "YouTube", "url": "https://youtube.com/@asteehorie", "icon": "Youtube" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/company/asteehorie", "icon": "Linkedin" }
+  ],
+  "orgChart": [
+    {
+      "name": "Ban Giám đốc",
+      "role": "ASTEE HORIE",
+      "children": [
+        { "name": "Phòng Kinh doanh", "role": "Sales & Marketing" },
+        { "name": "Phòng Kỹ thuật", "role": "R&D & Quality" },
+        { "name": "Phòng Sản xuất", "role": "Panel Production" },
+        { "name": "Phòng Lắp đặt", "role": "Installation Team" }
+      ]
+    }
+  ],
+  "applications": [
+    "Toilet space",
+    "Café wall",
+    "Salon interior",
+    "Spa atmosphere wall",
+    "Restaurant decoration",
+    "Hotel feature wall",
+    "Office refresh corner",
+    "Home interior accent wall"
+  ],
+  "designConcepts": [
+    { "title": "Modern Luxury", "description": "Dark tones + warm lighting", "icon": "Gem" },
+    { "title": "Japanese Minimal", "description": "Clean, calm, and elegant atmosphere", "icon": "Feather" },
+    { "title": "SNS-Friendly Space", "description": "Designed to look beautiful in photos and videos", "icon": "Camera" }
+  ]
+}

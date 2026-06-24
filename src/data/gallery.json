@@ -1,0 +1,91 @@
+[
+  {
+    "id": "1",
+    "slide": 1,
+    "cover": "/images/catalogue/slide-01/hero.png",
+    "images": ["/images/catalogue/slide-01/hero.png", "/images/catalogue/slide-01/01.png"]
+  },
+  {
+    "id": "2",
+    "slide": 2,
+    "cover": "/images/catalogue/slide-02/hero.png",
+    "images": [
+      "/images/catalogue/slide-02/hero.png",
+      "/images/catalogue/slide-02/01.png",
+      "/images/catalogue/slide-02/02.png",
+      "/images/catalogue/slide-02/03.png"
+    ]
+  },
+  {
+    "id": "3",
+    "slide": 3,
+    "cover": "/images/catalogue/slide-03/hero.png",
+    "images": ["/images/catalogue/slide-03/hero.png", "/images/catalogue/slide-03/01.png"]
+  },
+  {
+    "id": "4",
+    "slide": 4,
+    "cover": "/images/catalogue/slide-04/hero.png",
+    "images": [
+      "/images/catalogue/slide-04/hero.png",
+      "/images/catalogue/slide-04/01.png",
+      "/images/catalogue/slide-04/02.png",
+      "/images/catalogue/slide-04/03.png",
+      "/images/catalogue/slide-04/04.png"
+    ]
+  },
+  {
+    "id": "5",
+    "slide": 5,
+    "cover": "/images/catalogue/slide-05/hero.png",
+    "images": ["/images/catalogue/slide-05/hero.png", "/images/catalogue/slide-05/01.png"]
+  },
+  {
+    "id": "6",
+    "slide": 6,
+    "cover": "/images/catalogue/slide-06/hero.png",
+    "images": [
+      "/images/catalogue/slide-06/hero.png",
+      "/images/catalogue/slide-06/01.png",
+      "/images/catalogue/slide-06/02.png",
+      "/images/catalogue/slide-06/03.png"
+    ]
+  },
+  {
+    "id": "7",
+    "slide": 7,
+    "cover": "/images/catalogue/slide-07/hero.png",
+    "images": [
+      "/images/catalogue/slide-07/hero.png",
+      "/images/catalogue/slide-07/01.png",
+      "/images/catalogue/slide-07/02.png",
+      "/images/catalogue/slide-07/03.png",
+      "/images/catalogue/slide-07/04.png",
+      "/images/catalogue/slide-07/05.png",
+      "/images/catalogue/slide-07/06.png"
+    ]
+  },
+  {
+    "id": "8",
+    "slide": 8,
+    "cover": "/images/catalogue/slide-08/hero.png",
+    "images": [
+      "/images/catalogue/slide-08/hero.png",
+      "/images/catalogue/slide-08/01.png",
+      "/images/catalogue/slide-08/02.png",
+      "/images/catalogue/slide-08/03.png"
+    ]
+  },
+  {
+    "id": "9",
+    "slide": 9,
+    "cover": "/images/catalogue/slide-09/hero.png",
+    "images": ["/images/catalogue/slide-09/hero.png"]
+  },
+  {
+    "id": "10",
+    "slide": 10,
+    "cover": "/images/catalogue/slide-10/hero.png",
+    "images": ["/images/catalogue/slide-10/hero.png", "/images/catalogue/slide-10/01.png"]
+  }
+]

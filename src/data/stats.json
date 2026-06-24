@@ -1,0 +1,6 @@
+[
+  { "value": "10", "label": "Slide catalogue", "suffix": "+" },
+  { "value": "12.5", "label": "Kích thước panel", "suffix": " cm" },
+  { "value": "8", "label": "Ứng dụng không gian", "suffix": "+" },
+  { "value": "100", "label": "Test môi trường đạt", "suffix": "%" }
+]

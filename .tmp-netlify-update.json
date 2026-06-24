@@ -1,0 +1,11 @@
+{
+  "site_id": "a72b46f6-6a73-4bc6-bdcd-d3518b07d9c6",
+  "body": {
+    "build_settings": {
+      "cmd": "npm run build",
+      "dir": "",
+      "base": "",
+      "functions_dir": null
+    }
+  }
+}

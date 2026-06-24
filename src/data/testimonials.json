@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Khách hàng Café",
+    "role": "Chủ quán",
+    "company": "Café Partner",
+    "content": "Panel Gold với LED lighting giúp khách chụp ảnh và chia sẻ SNS giúp quán viral một cách dễ dàng hơn.",
+    "avatar": "/images/catalogue/slide-02/hero.png",
+    "rating": 5
+  },
+  {
+    "id": "2",
+    "name": "Khách hàng Salon",
+    "role": "Giám đốc",
+    "company": "Beauty Room",
+    "content": "Wall Panel Timeless Gold tạo ấn tượng premium ngay từ quầy lễ tân. Small Panel, Big Impact!",
+    "avatar": "/images/catalogue/slide-05/hero.png",
+    "rating": 5
+  },
+  {
+    "id": "3",
+    "name": "Kỹ sư QA",
+    "role": "Phòng Kỹ thuật",
+    "company": "ASTEE HORIE",
+    "content": "Panel Silver chịu ẩm và hóa chất tốt — phù hợp môi trường toilet space khắc nghiệt.",
+    "avatar": "/images/catalogue/slide-07/hero.png",
+    "rating": 5
+  }
+]

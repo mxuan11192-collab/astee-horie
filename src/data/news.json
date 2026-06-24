@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "slug": "ra-mat-decorative-wall-panel-concept",
+    "title": "Ra mắt Decorative Wall Panel Concept",
+    "excerpt": "Transform Your Space — Japanese Inspired, Premium Atmosphere, Easy Installation.",
+    "content": "ASTEE HORIE chính thức giới thiệu concept The Gold of Toilet — tấm ốp tường trang trí phong cách Nhật Bản với hai hoàn thiện Gold & Silver.\n\nSản phẩm nhẹ, dễ lắp đặt, bền lâu và tạo vẻ ngoài premium. Ứng dụng linh hoạt tại café, salon, spa, nhà hàng, khách sạn, văn phòng và toilet space.\n\nSmall Renovation. Big Impression.",
+    "image": "/images/catalogue/slide-01/hero.png",
+    "author": "ASTEE HORIE",
+    "date": "2025-06-01",
+    "category": "Sản phẩm mới",
+    "tags": ["Wall Panel", "Gold", "Silver", "Japanese Inspired"]
+  },
+  {
+    "id": "2",
+    "slug": "before-after-cafe-renovation",
+    "title": "Sức mạnh Before / After — Cải tạo Café",
+    "excerpt": "Một thay đổi nhỏ có thể biến đổi toàn bộ không gian.",
+    "content": "Khách hàng ngày nay chú ý đến: Comfort, Atmosphere, Lighting, Visual experience, Sustainable aesthetics.\n\nThiết kế đẹp cải thiện ngay: Customer impression, Brand image, Premium feeling, Productivity & experience.\n\nBefore → After là công cụ marketing mạnh nhất của chúng tôi.",
+    "image": "/images/catalogue/slide-02/hero.png",
+    "author": "ASTEE HORIE",
+    "date": "2025-04-15",
+    "category": "Dự án",
+    "tags": ["Before After", "Café", "Renovation"]
+  },
+  {
+    "id": "3",
+    "slug": "panel-technology-guide",
+    "title": "Công nghệ Panel nhẹ — Hướng dẫn lắp đặt",
+    "excerpt": "Maximum visual impact with minimal construction — Easy | Fast | Premium.",
+    "content": "Quy trình lắp đặt 3 bước:\n1. Vệ sinh bề mặt tường\n2. Bôi keo chuyên dụng\n3. Gắn panel và hoàn thiện ánh sáng/décor\n\nƯu điểm: không xây dựng lớn, ít bụi, lắp nhanh, DIY-friendly, tối thiểu gián đoạn kinh doanh.",
+    "image": "/images/catalogue/slide-03/hero.png",
+    "author": "Đội ngũ Kỹ thuật",
+    "date": "2025-03-10",
+    "category": "Kiến thức",
+    "tags": ["Panel Technology", "Installation", "DIY"]
+  }
+]

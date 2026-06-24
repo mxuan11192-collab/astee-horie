@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1",
+    "slug": "cafe-before-after",
+    "name": "Café Renovation — Before / After",
+    "client": "Café Partner",
+    "duration": "2024",
+    "description": "Cải tạo không gian café từ tường trơn sang panel gỗ/ vàng với LED backlight — tạo atmosphere ấm cúng, premium.",
+    "result": "Tăng ấn tượng khách hàng, cải thiện brand image và khuyến khích khách chụp ảnh chia sẻ SNS.",
+    "image": "/images/catalogue/slide-02/hero.png",
+    "images": [
+      "/images/catalogue/slide-02/hero.png",
+      "/images/catalogue/slide-02/01.png",
+      "/images/catalogue/slide-02/02.png"
+    ],
+    "category": "Café & F&B"
+  },
+  {
+    "id": "2",
+    "slug": "beauty-room-gold-panel",
+    "name": "Beauty Room — Timeless Gold",
+    "client": "Salon Partner",
+    "duration": "2024",
+    "description": "Lắp panel Timeless Gold cho quầy lễ tân beauty room — Small Panel, Big Impact.",
+    "result": "Không gian sạch, hiện đại, premium và visually unique — khách hàng ấn tượng ngay từ cửa.",
+    "image": "/images/catalogue/slide-05/hero.png",
+    "images": [
+      "/images/catalogue/slide-05/hero.png",
+      "/images/catalogue/slide-05/01.png"
+    ],
+    "category": "Salon & Spa"
+  },
+  {
+    "id": "3",
+    "slug": "hotel-feature-wall",
+    "name": "Hotel Feature Wall",
+    "client": "Hotel Partner",
+    "duration": "2023",
+    "description": "Tường feature Gold panel với LED lighting cho sảnh khách sạn.",
+    "result": "Tạo điểm nhấn sang trọng, tăng giá trị thị giác với chi phí cải tạo thấp.",
+    "image": "/images/catalogue/slide-04/hero.png",
+    "images": [
+      "/images/catalogue/slide-04/hero.png",
+      "/images/catalogue/slide-04/01.png",
+      "/images/catalogue/slide-04/02.png"
+    ],
+    "category": "Khách sạn"
+  },
+  {
+    "id": "4",
+    "slug": "toilet-space-upgrade",
+    "name": "Toilet Space Upgrade",
+    "client": "Commercial Building",
+    "duration": "2025",
+    "description": "Nâng cấp không gian vệ sinh với panel Silver — chịu ẩm, chống hóa chất.",
+    "result": "Vượt qua test môi trường khắc nghiệt — không bong, không phồng sau 7 ngày ngâm nước nóng.",
+    "image": "/images/catalogue/slide-08/hero.png",
+    "images": [
+      "/images/catalogue/slide-08/hero.png",
+      "/images/catalogue/slide-08/01.png",
+      "/images/catalogue/slide-09/hero.png"
+    ],
+    "category": "Toilet Space"
+  }
+]

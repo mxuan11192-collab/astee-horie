@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "title": "The Gold of Toilet | ASTEE HORIE VN",
+    "description": "ASTEE HORIE VN — 高級装飾壁パネル「The Gold of Toilet」。和風インスパイア、Gold＆Silver仕上げ、軽量・迅速施工、上質な空間づくり。"
+  },
+  "common": {
+    "readMore": "続きを読む",
+    "viewAll": "すべて見る",
+    "learnMore": "詳しく見る",
+    "contactUs": "お問い合わせ",
+    "getQuote": "お見積り",
+    "requestQuote": "お見積り依頼",
+    "callNow": "Call Now",
+    "callNowEmoji": "📞 Call Now",
+    "zaloEmoji": "💬 Zalo",
+    "requestQuoteEmoji": "📧 Request Quote",
+    "sendRequest": "送信する",
+    "sending": "送信中...",
+    "close": "閉じる",
+    "home": "ホーム",
+    "slide": "スライド",
+    "before": "Before",
+    "after": "After",
+    "catalogue": "カタログ",
+    "downloadPdf": "PDFダウンロード",
+    "specifications": "仕様",
+    "relatedProducts": "関連製品",
+    "share": "共有",
+    "applyNow": "応募する",
+    "requirements": "応募要件",
+    "benefits": "福利厚生",
+    "process": "プロセス",
+    "result": "成果",
+    "client": "クライアント",
+    "duration": "期間",
+    "category": "カテゴリー",
+    "allRights": "All rights reserved.",
+    "designedBy": "The Gold of Toilet Team 制作"
+  },
+  "nav": {
+    "home": "ホーム",
+    "about": "会社概要",
+    "products": "製品",
+    "services": "サービス",
+    "projects": "施工事例",
+    "news": "ニュース",
+    "gallery": "ギャラリー",
+    "careers": "採用",
+    "contact": "お問い合わせ"
+  },
+  "footer": {
+    "quickLinks": "クイックリンク",
+    "policies": "ポリシー",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contactTitle": "お問い合わせ"
+  },
+  "company": {
+    "name": "ASTEE HORIE VN",
+    "productLine": "The Gold of Toilet",
+    "tagline": "空間を変える — 装飾壁パネルコンセプト",
+    "description": "ASTEE HORIE VNは高級装飾壁パネル「The Gold of Toilet」をご提供。和風インスパイアのGold＆Silver仕上げ、軽量パネル技術、迅速施工、プレミアムな仕上がり。パネルを販売するだけでなく、記憶に残る空間を創出します。",
+    "vision": "日常の空間を忘れられない体験へ。強い印象、より良い雰囲気、より高いブランド価値を実現します。",
+    "mission": "軽量で施工しやすい高級装飾壁パネルにより、最適コストで迅速な空間リニューアルを支援します。",
+    "workingHours": "月〜土 8:00〜17:30",
+    "address": "Lot B-2.5, D1 Street, Dong An 2 Industrial Park, Binh Duong Ward, Ho Chi Minh City",
+    "founded": "2015"
+  },
+  "home": {
+    "hero": {
+      "badge": "The Gold of Toilet — ASTEE HORIE",
+      "title": "空間を",
+      "titleHighlight": "変える",
+      "subtitle": "空間を変える — 装飾壁パネルコンセプト",
+      "description": "和風インスパイア • 上質な雰囲気 • 簡単施工 — Gold＆Silver仕上げ",
+      "viewProducts": "製品を見る",
+      "viewCatalogue": "カタログを見る",
+      "imageAlt": "工場でのゴールドパネル仕上げライン — ASTEE HORIE"
+    },
+    "intro": {
+      "subtitle": "私たちについて"
+    },
+    "products": {
+      "subtitle": "製品",
+      "title": "注目製品",
+      "description": "The Gold of Toilet — 軽量技術の高級装飾パネル"
+    },
+    "whyUs": {
+      "subtitle": "選ばれる理由",
+      "title": "ASTEE HORIEが選ばれる理由",
+      "description": "迅速なビジュアルリニューアル — 小さな改装、大きな印象"
+    },
+    "catalogue": {
+      "subtitle": "カタログ",
+      "title": "The Gold of Toilet — カタログ内容",
+      "description": "PowerPointから抽出した高解像度の個別画像 — スライドごとに鮮明に表示"
+    },
+    "stats": {
+      "subtitle": "数字で見る",
+      "title": "数字で見る ASTEE HORIE"
+    },
+    "clients": {
+      "subtitle": "パートナー",
+      "title": "お客様・パートナー"
+    },
+    "testimonials": {
+      "subtitle": "お客様の声",
+      "title": "お客様の声"
+    },
+    "beforeAfter": {
+      "subtitle": "Before / After",
+      "title": "Before → After の力",
+      "description": "小さな変化が空間全体を変える — 最強のマーケティングツール。"
+    },
+    "contact": {
+      "subtitle": "お問い合わせ",
+      "title": "お問い合わせ",
+      "description": "24時間以内にご返信いたします",
+      "address": "住所",
+      "hotline": "ホットライン",
+      "email": "メール"
+    },
+    "map": {
+      "title": "オフィス所在地"
+    }
+  },
+  "applicationForm": {
+    "title": "応募",
+    "coverLetter": "志望動機",
+    "uploadCv": "履歴書をアップロード（PDF、DOC — 最大5MB）",
+    "submit": "応募する",
+    "success": "応募が正常に送信されました。"
+  },
+  "quoteForm": {
+    "title": "お問い合わせ",
+    "description": "ご要望をお送りください。ASTEE HORIE VNの担当者が最適なご提案をいたします。",
+    "labels": {
+      "name": "Họ và tên / Full Name / お名前 *",
+      "company": "Công ty / Company / 会社名",
+      "country": "Quốc gia / Country / 国",
+      "phone": "Số điện thoại / Phone Number / 電話番号 *",
+      "email": "Email *",
+      "projectType": "Loại công trình / Project Type",
+      "area": "Diện tích dự kiến (m²)",
+      "quantity": "Số lượng dự kiến",
+      "colors": "Màu sắc quan tâm",
+      "budget": "Ngân sách dự kiến",
+      "timeline": "Thời gian triển khai",
+      "requirements": "Nội dung yêu cầu"
+    },
+    "requirementsPlaceholder": "Mô tả nhu cầu, hình ảnh hoặc bản vẽ đính kèm.",
+    "uploadLabel": "添付ファイル",
+    "uploadTypes": "PDF · JPG · PNG · AutoCAD File · ZIP",
+    "uploadMaxSize": "最大容量: 20MB",
+    "uploadChoose": "ファイルを選択",
+    "submit": "見積りを依頼する",
+    "sending": "送信中...",
+    "close": "閉じる",
+    "successTitle": "送信完了",
+    "successMessage": "お問い合わせありがとうございます。\n担当者より24時間以内にご連絡いたします。",
+    "error": "エラーが発生しました。ホットライン ",
+    "errorMaxSize": "ファイルの合計サイズが20MBを超えています。",
+    "errorFileType": "対応していないファイル形式です。",
+    "projectTypes": {
+      "cafe": "カフェ",
+      "restaurant": "レストラン",
+      "hair_salon": "美容室",
+      "spa": "スパ",
+      "hotel": "ホテル",
+      "office": "オフィス",
+      "retail_store": "小売店",
+      "residential": "住宅",
+      "other": "その他"
+    }
+  },
+  "form": {
+    "title": "メッセージを送る",
+    "quoteTitle": "お見積り依頼",
+    "name": "お名前 *",
+    "phone": "電話番号 *",
+    "email": "メール *",
+    "product": "ご関心の製品",
+    "message": "内容 *",
+    "success": "ありがとうございます。24時間以内にご連絡いたします。",
+    "error": "エラーが発生しました。ホットラインまでお電話ください。"
+  },
+  "pages": {
+    "about": {
+      "title": "会社概要",
+      "pageHeading": "ASTEE HORIE VNについて",
+      "subtitle": "日本技術で価値を創造する",
+      "aboutUsHeading": "私たちについて",
+      "introP1": "ASTEE HORIE VNは100%日本資本の企業であり、電子・自動車・家電・関連産業向けの表面処理および製品仕上げソリューションを提供しています。",
+      "introP2": "日本の先進技術、厳格な品質管理システム、経験豊富な技術チームにより、ASTEE HORIE VNは国際基準を満たす高精度の高品質製品をお届けします。",
+      "introP3": "技術革新と生産能力の向上を続け、お客様とパートナーに持続可能な価値を創造します。",
+      "productHighlightTitle": "注目製品 — 装飾壁パネル",
+      "productHighlightP1": "コア製造事業に加え、ASTEE HORIE VNは高級装飾壁パネルによるモダンな内装ソリューションを展開しています。洗練されたデザインで、住空間や商業空間を格上げします。",
+      "productHighlightP2": "装飾壁パネルは、空間を素早く低コストでリニューアルできるソリューションです。モダンなデザインと優れた品質により、住宅、オフィス、美容室、レストラン、ホテル、小売店など幅広い用途に適しています。",
+      "advantagesTitle": "主なメリット",
+      "advantages": [
+        "高級感のあるモダンで洗練されたデザイン",
+        "施工・メンテナンス・交換が容易",
+        "最適コストで迅速な空間リニューアル",
+        "耐久性に優れ、美観を長期間維持",
+        "多様なスタイルと内装空間に対応"
+      ],
+      "closingTagline": "ASTEE HORIE VN — 日本技術で空間を格上げし、持続可能な価値を創造します。",
+      "description": "100%日本資本 — 表面処理・仕上げ加工・高級装飾壁パネル",
+      "visionTitle": "ビジョン",
+      "missionTitle": "ミッション",
+      "valuesTitle": "コアバリュー",
+      "historyTitle": "沿革",
+      "applicationsTitle": "適用空間",
+      "designTitle": "デザインコンセプト",
+      "orgTitle": "組織"
+    },
+    "products": {
+      "title": "製品",
+      "description": "The Gold of Toilet — Gold＆Silverパネル、軽量技術、接着剤"
+    },
+    "services": {
+      "title": "サービス",
+      "description": "設計コンサル、迅速リニューアル、プロ施工、トイレ空間ソリューション"
+    },
+    "projects": {
+      "title": "施工事例",
+      "description": "実績 — Before/After、カフェ、サロン、ホテル、トイレ空間",
+      "projectDesc": "プロジェクト概要",
+      "resultTitle": "達成結果"
+    },
+    "news": {
+      "title": "ニュース",
+      "description": "The Gold of Toiletとパネル技術に関するニュース"
+    },
+    "gallery": {
+      "title": "ギャラリー",
+      "description": "カタログ、施工プロセス、品質試験の画像",
+      "catalogueTitle": "ASTEE HORIE カタログ"
+    },
+    "careers": {
+      "title": "採用情報",
+      "description": "ASTEE HORIE VN のキャリア"
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "description": "いつでもサポートいたします",
+      "mapTitle": "Googleマップ"
+    },
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "description": "ASTEE HORIE お客様情報保護方針"
+    },
+    "terms": {
+      "title": "利用規約",
+      "description": "ASTEE HORIE ウェブサイト利用規約"
+    }
+  },
+  "whyChooseUs": [
+    {
+      "title": "軽量",
+      "description": "12.5×12.5cmパネル — 扱いやすく施工も簡単。"
+    },
+    {
+      "title": "簡単施工",
+      "description": "短工期でコスト削減。"
+    },
+    {
+      "title": "耐久性",
+      "description": "高品質素材で長期使用。"
+    },
+    {
+      "title": "上質な外観",
+      "description": "空間を洗練された印象に。"
+    },
+    {
+      "title": "防水性",
+      "description": "トイレ・スパに最適。"
+    },
+    {
+      "title": "SNS映え",
+      "description": "写真・動画で美しく映える設計。"
+    }
+  ],
+  "stats": [
+    {
+      "value": "10",
+      "label": "カタログスライド",
+      "suffix": "+"
+    },
+    {
+      "value": "12.5",
+      "label": "パネルサイズ",
+      "suffix": " cm"
+    },
+    {
+      "value": "8",
+      "label": "適用空間",
+      "suffix": "+"
+    },
+    {
+      "value": "100",
+      "label": "環境試験合格",
+      "suffix": "%"
+    }
+  ],
+  "coreValues": [
+    {
+      "title": "プレミアムな質感",
+      "description": "洗練されたモダンで独自性のある仕上がり。"
+    },
+    {
+      "title": "簡単施工",
+      "description": "粉塵・騒音・営業中断を最小化。"
+    },
+    {
+      "title": "長期耐久",
+      "description": "水・熱・洗浄化学品に耐性。"
+    },
+    {
+      "title": "軽量パネル",
+      "description": "12.5×12.5cm — 裁断・DIY施工も容易。"
+    }
+  ],
+  "history": [
+    {
+      "year": "2015",
+      "title": "ASTEE HORIE設立",
+      "description": "ベトナムで高級装飾壁パネルを開始。"
+    },
+    {
+      "year": "2018",
+      "title": "The Gold of Toilet発売",
+      "description": "和風インスパイア Gold＆Silverコンセプト。"
+    },
+    {
+      "year": "2021",
+      "title": "軽量パネル技術",
+      "description": "12.5×12.5cmシステム — 迅速施工・プレミアム仕上げ。"
+    },
+    {
+      "year": "2025",
+      "title": "適用拡大",
+      "description": "カフェ、サロン、スパ、ホテル、オフィス、トイレへ展開。"
+    }
+  ],
+  "applications": [
+    "トイレ空間",
+    "カフェ壁面",
+    "サロンインテリア",
+    "スパ雰囲気壁",
+    "レストラン装飾",
+    "ホテル特徴壁",
+    "オフィスリフレッシュ",
+    "住宅アクセント壁"
+  ],
+  "designConcepts": [
+    {
+      "title": "モダンラグジュアリー",
+      "description": "ダークトーン＋暖色照明"
+    },
+    {
+      "title": "ジャパニーズミニマル",
+      "description": "清潔で落ち着いた上品な空間"
+    },
+    {
+      "title": "SNSフレンドリー",
+      "description": "写真・動画映えするデザイン"
+    }
+  ],
+  "orgChart": {
+    "board": "経営陣",
+    "sales": "営業部",
+    "salesRole": "営業・マーケティング",
+    "rd": "技術部",
+    "rdRole": "R&D・品質",
+    "production": "生産部",
+    "productionRole": "パネル生産",
+    "install": "施工部",
+    "installRole": "施工チーム"
+  },
+  "pptSlides": [
+    {
+      "title": "装飾壁パネルコンセプト",
+      "subtitle": "空間を変える",
+      "description": "和風インスパイア • 上質な雰囲気 • 簡単施工。Gold＆Silver仕上げ。"
+    },
+    {
+      "title": "Before / After の力",
+      "subtitle": "小さな変化が空間全体を変える",
+      "description": "Before → After は最強のマーケティングツール。"
+    },
+    {
+      "title": "パネル技術",
+      "subtitle": "軽量パネル技術",
+      "description": "簡単施工 • 迅速リニューアル • プレミアム仕上げ"
+    },
+    {
+      "title": "デザインと適用",
+      "subtitle": "多様な空間に対応",
+      "description": "トイレ、カフェ、サロン、スパ、レストラン、ホテル、オフィス、住宅。"
+    },
+    {
+      "title": "Wall Panel Timeless Gold",
+      "subtitle": "小さなパネル • 大きなインパクト",
+      "description": "サイズ：12.5×12.5cm。パネル販売だけでなく、雰囲気を創ります。"
+    },
+    {
+      "title": "プロジェクトフロー",
+      "subtitle": "迅速・スムーズな進行",
+      "description": "5ステップ：設計 → 計測 → 製造 → 施工 → スタイリング"
+    },
+    {
+      "title": "多様な用途",
+      "subtitle": "多様な空間",
+      "description": "カフェ、サロン、スパ、ホテル、オフィス、トイレ空間。"
+    },
+    {
+      "title": "デザインスタイル",
+      "subtitle": "ミニマル — ラグジュアリー",
+      "description": "Modern Luxury、Japanese Minimal、SNS向け空間。"
+    },
+    {
+      "title": "プレミアム仕上げ",
+      "subtitle": "Gold & Silver",
+      "description": "2種のメタリック仕上げ — 簡単施工、長持ち。"
+    },
+    {
+      "title": "ASTEE HORIE",
+      "subtitle": "日常の空間を忘れられない体験へ",
+      "description": "壁を飾るだけでなく、空間の感じ方を変えます。"
+    }
+  ],
+  "newsPage": {
+    "all": "すべて",
+    "searchPlaceholder": "記事を検索...",
+    "noResults": "該当する記事が見つかりません。"
+  },
+  "productsPage": {
+    "all": "すべて",
+    "searchPlaceholder": "製品を検索...",
+    "noResults": "該当する製品が見つかりません。"
+  },
+  "products": {
+    "items": [
+      {
+        "slug": "wall-panel-timeless-gold",
+        "name": "Wall Panel Timeless Gold",
+        "category": "装飾パネル",
+        "shortDescription": "ゴールドパネル12.5×12.5cm — 小さなパネル、大きなインパクト。和風インスパイア。",
+        "description": "Wall Panel Timeless GoldはThe Gold of Toiletの主力製品。12.5×12.5cm、縦リブ、メタリックゴールド仕上げ。複数枚でシームレスな高級壁面に。カフェ、サロン、スパ、ホテル、オフィス、トイレに最適。",
+        "galleryCaptions": [
+          "仕上げサンプル — Gold & Silver",
+          "エグゼクティブオフィス — アクセントウォール",
+          "リビング — 上質で温かい空間",
+          "キッチン — プレミアムアイランド",
+          "レストラン — F&B向けラグジュアリー"
+        ],
+        "specs": [
+          {
+            "label": "サイズ",
+            "value": "12.5×12.5 cm / 枚"
+          },
+          {
+            "label": "仕上げ",
+            "value": "Timeless Gold — メタリック"
+          },
+          {
+            "label": "テクスチャ",
+            "value": "縦リブパターン"
+          },
+          {
+            "label": "特長",
+            "value": "軽量・防水・耐久"
+          },
+          {
+            "label": "施工",
+            "value": "専用接着剤 / DIY対応"
+          }
+        ]
+      },
+      {
+        "slug": "wall-panel-timeless-silver",
+        "name": "Wall Panel Timeless Silver",
+        "category": "装飾パネル",
+        "shortDescription": "洗練されたシルバー — あらゆる空間に上品な仕上げ。",
+        "description": "Timeless Silverはミニマルでモダン。サロン、スパ、オフィスに最適。Goldと同じ軽量技術・迅速施工。",
+        "specs": [
+          {
+            "label": "サイズ",
+            "value": "12.5×12.5 cm / 枚"
+          },
+          {
+            "label": "仕上げ",
+            "value": "Timeless Silver — メタリック"
+          },
+          {
+            "label": "テクスチャ",
+            "value": "縦リブパターン"
+          },
+          {
+            "label": "特長",
+            "value": "軽量・防水・耐久"
+          }
+        ]
+      },
+      {
+        "slug": "panel-technology-system",
+        "name": "パネル技術システム",
+        "category": "パネルシステム",
+        "shortDescription": "軽量パネル技術 — 簡単・迅速・プレミアム。",
+        "description": "大規模工事なしで迅速なビジュアルリニューアル。粉塵・騒音・営業中断を最小化。",
+        "specs": [
+          {
+            "label": "技術",
+            "value": "軽量パネル技術"
+          },
+          {
+            "label": "施工",
+            "value": "3ステップ：清掃 → 接着 → 取付"
+          },
+          {
+            "label": "メリット",
+            "value": "大工事不要、DIY対応"
+          }
+        ]
+      },
+      {
+        "slug": "led-lighting-upgrade",
+        "name": "LED照明アップグレード",
+        "category": "アップグレード",
+        "shortDescription": "統合LED — パネル壁のプレミアム光演出。",
+        "description": "暖色LEDバックライトで上質な雰囲気。Gold＆Silverとモダンラグジュアリーに最適。",
+        "specs": [
+          {
+            "label": "タイプ",
+            "value": "LEDストリップ 暖色"
+          },
+          {
+            "label": "用途",
+            "value": "パネルバックライト、コーブ照明"
+          }
+        ]
+      },
+      {
+        "slug": "decor-upgrade-package",
+        "name": "デコールアップグレードパッケージ",
+        "category": "アップグレード",
+        "shortDescription": "棚、ロゴウォール、アロマ、ミラー強化。",
+        "description": "低コストで空間を完成させるオプションパッケージ。",
+        "specs": [
+          {
+            "label": "内容",
+            "value": "棚、ロゴウォール、アロマ、ミラー"
+          },
+          {
+            "label": "スタイル",
+            "value": "モダンラグジュアリー / ジャパニーズミニマル"
+          }
+        ]
+      }
+    ]
+  },
+  "services": {
+    "items": [
+      {
+        "slug": "tu-van-thiet-ke-khong-gian",
+        "name": "空間デザインコンサル",
+        "shortDescription": "最適なスタイルとテクスチャ — 和風、モダンラグジュアリー。",
+        "description": "Gold/Silver選定、パネル配置、LED照明をカフェ、サロン、スパ、ホテル、オフィス、トイレ向けにご提案。",
+        "process": [
+          {
+            "title": "デザイン選定",
+            "description": "スタイルとテクスチャを選択。"
+          },
+          {
+            "title": "現地計測",
+            "description": "壁面寸法と施工範囲を確認。"
+          },
+          {
+            "title": "パネル製造",
+            "description": "仕様に応じて製造・カスタム。"
+          },
+          {
+            "title": "施工",
+            "description": "現地施工、中断最小化。"
+          },
+          {
+            "title": "最終スタイリング",
+            "description": "照明・デコールを最適化。"
+          }
+        ]
+      },
+      {
+        "slug": "cai-tao-nhanh-cafe",
+        "name": "カフェ・F&B迅速リニューアル",
+        "shortDescription": "Before → After — パネルと暖色照明で空間変革。",
+        "description": "カフェ・レストラン向け迅速改装。来客印象・ブランドイメージ・SNS拡散を促進。",
+        "process": [
+          {
+            "title": "Before調査",
+            "description": "現状空間を評価。"
+          },
+          {
+            "title": "After設計",
+            "description": "パネル＋LED提案。"
+          },
+          {
+            "title": "施工",
+            "description": "1〜3日でパネル施工。"
+          },
+          {
+            "title": "引渡し",
+            "description": "営業再開可能な空間へ。"
+          }
+        ]
+      },
+      {
+        "slug": "lap-dat-panel-chuyen-nghiep",
+        "name": "プロフェッショナルパネル施工",
+        "shortDescription": "によるプロ施工。",
+        "description": "3ステップ：面清掃 → 塗布 → パネル・照明仕上げ。",
+        "process": [
+          {
+            "title": "面清掃",
+            "description": "施工前に壁面を清掃。"
+          },
+          {
+            "title": "接着剤塗布",
+            "description": "使用。"
+          },
+          {
+            "title": "パネル取付",
+            "description": "パネル・LED/デコール仕上げ。"
+          }
+        ]
+      },
+      {
+        "slug": "giai-phap-toilet-space",
+        "name": "トイレ空間ソリューション",
+        "shortDescription": "厳しい環境向け防湿・耐化学品パネル。",
+        "description": "The Gold of Toiletはトイレ向け設計。は温水・高湿度・化学試験合格。",
+        "process": [
+          {
+            "title": "環境評価",
+            "description": "湿度・熱条件を確認。"
+          },
+          {
+            "title": "材料選定",
+            "description": "Silver/Gold＋。"
+          },
+          {
+            "title": "施工・検査",
+            "description": "防水・剥離耐性を確認。"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "items": [
+      {
+        "slug": "cafe-before-after",
+        "name": "カフェリニューアル — Before / After",
+        "client": "カフェパートナー",
+        "category": "カフェ・F&B",
+        "description": "無地の壁からゴールドパネル＋LEDへ — 温かみあるプレミアム空間に。",
+        "result": "来客印象向上、ブランドイメージ改善、SNS投稿増加。"
+      },
+      {
+        "slug": "beauty-room-gold-panel",
+        "name": "ビューティールーム — Timeless Gold",
+        "client": "サロンパートナー",
+        "category": "サロン・スパ",
+        "description": "受付にTimeless Gold — 小さなパネル、大きなインパクト。",
+        "result": "清潔でモダン、プレミアムな第一印象。"
+      },
+      {
+        "slug": "hotel-feature-wall",
+        "name": "ホテル特徴壁",
+        "client": "ホテルパートナー",
+        "category": "ホテル",
+        "description": "ロビーのゴールド特徴壁＋LED照明。",
+        "result": "低コストで洗練されたフォーカルポイント。"
+      },
+      {
+        "slug": "toilet-space-upgrade",
+        "name": "トイレ空間アップグレード",
+        "client": "商業ビル",
+        "category": "トイレ空間",
+        "description": "シルバーパネル＋ — 防湿・耐化学品。",
+        "result": "厳しい環境試験合格 — 温水7日浸漬後も剥離なし。"
+      }
+    ]
+  },
+  "news": {
+    "items": [
+      {
+        "slug": "ra-mat-decorative-wall-panel-concept",
+        "title": "装飾壁パネルコンセプト発売",
+        "excerpt": "空間を変える — 和風、上質な雰囲気、簡単施工。",
+        "content": "ASTEE HORIEがThe Gold of Toiletを正式発表 — 和風インスパイアのGold＆Silver装飾壁パネル。\n\n軽量・施工容易・耐久・プレミアム外観。カフェ、サロン、スパ、レストラン、ホテル、オフィス、トイレに対応。\n\n小さな改装、大きな印象。",
+        "category": "新製品",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "before-after-cafe-renovation",
+        "title": "Before / After — カフェ改装",
+        "excerpt": "小さな変化が空間全体を変える。",
+        "content": "現代のお客様は快適性、雰囲気、照明、視覚体験、持続的な美意識を重視。\n\n良いデザインは印象、ブランド、プレミアム感、体験を向上。\n\nBefore → Afterは最強のマーケティングツール。",
+        "category": "施工事例",
+        "author": "ASTEE HORIE"
+      },
+      {
+        "slug": "panel-technology-guide",
+        "title": "軽量パネル技術 — 施工ガイド",
+        "excerpt": "最小工事で最大のビジュアルインパクト — 簡単・迅速・プレミアム。",
+        "content": "3ステップ施工：\n1. 壁面清掃\n2. keo chuyên dụng塗布\n3. パネル取付・照明/デコール仕上げ\n\n大工事不要、粉塵少、迅速、DIY対応、営業中断最小。",
+        "category": "ナレッジ",
+        "author": "技術チーム"
+      }
+    ]
+  },
+  "gallery": {
+    "items": [
+      {
+        "title": "製品カタログ",
+        "description": "PowerPoint由来のThe Gold of Toilet全内容。"
+      },
+      {
+        "title": "プロセス・事例",
+        "description": "施工プロセス、フロー、現場写真。"
+      },
+      {
+        "title": "品質認証",
+        "description": "実績写真とデザインスタイル。"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "カフェお客様",
+      "role": "オーナー",
+      "company": "カフェパートナー",
+      "content": "GoldパネルとLED照明でお客様の撮影・SNS共有が増え、カフェがより簡単に話題になりました。"
+    },
+    {
+      "name": "サロンお客様",
+      "role": "ディレクター",
+      "company": "ビューティールーム",
+      "content": "Timeless Goldが受付でプレミアム印象。小さなパネル、大きなインパクト！"
+    },
+    {
+      "name": "QAエンジニア",
+      "role": "技術部",
+      "company": "ASTEE HORIE",
+      "content": "Silverパネルは湿気・化学品に強く、トイレ空間に最適です。"
+    }
+  ],
+  "careers": {
+    "items": [
+      {
+        "slug": "ky-su-ban-hang",
+        "title": "セールスエンジニア",
+        "department": "営業",
+        "location": "ホーチミン市",
+        "type": "正社員",
+        "salary": "15〜25百万VND＋歩合",
+        "description": "装飾壁パネルソリューションをB2B/B2Cに提案。代理店・投資家関係を構築。",
+        "requirements": [
+          "大卒以上、建築/インテリア/design優遇",
+          "装飾材・インテリア2年以上",
+          "コミュニケーション・プレゼン力",
+          "バイク保有、出張可"
+        ],
+        "benefits": [
+          "固定給＋歩合",
+          "社会保険完備",
+          "年次社員旅行",
+          "製品研修"
+        ]
+      },
+      {
+        "slug": "thiet-ke-san-pham",
+        "title": "プロダクトデザイナー",
+        "department": "R&D",
+        "location": "ビンズオン",
+        "type": "正社員",
+        "salary": "20〜35百万VND",
+        "description": "新パネル・デコールソリューションを技術・マーケと連携して設計。",
+        "requirements": [
+          "インダストリアルデザイン等",
+          "SolidWorks, Rhino, Keyshot",
+          "プロダクトポートフォリオ",
+          "装飾材・仕上げの知識"
+        ],
+        "benefits": [
+          "クリエイティブ環境",
+          "競争力給与",
+          "インテリア展示会参加",
+          "R&Dリードパス"
+        ]
+      },
+      {
+        "slug": "ky-su-qa-qc",
+        "title": "QA/QCエンジニア",
+        "department": "生産部",
+        "location": "ビンズオン",
+        "type": "正社員",
+        "salary": "12〜18百万VND",
+        "description": "工場でのパネル・接着剤の品質管理、規格と環境試験の遵守を担当。",
+        "requirements": [
+          "機械/化学/材料系の学位",
+          "QA/QC経験1年以上",
+          "ISO 9001の知識",
+          "細部への注意力と責任感"
+        ],
+        "benefits": [
+          "安定シフト",
+          "夜勤手当",
+          "工場昼食",
+          "社内ISO研修"
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "content": "ASTEE HORIEは個人情報保護をお約束します。製品・サービス案内に必要な情報のみ収集し、法的要請以外で第三者に共有しません。"
+  },
+  "terms": {
+    "content": "ASTEE HORIEサイト利用により、コンテンツ、カタログ画像の著作権、連絡先情報に関する規約に同意したものとみなします。製品画像の権利はASTEE HORIE VNに帰属します。"
+  }
+}

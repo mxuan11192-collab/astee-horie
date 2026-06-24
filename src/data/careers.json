@@ -1,0 +1,68 @@
+[
+  {
+    "id": "1",
+    "slug": "ky-su-ban-hang",
+    "title": "Kỹ sư Bán hàng",
+    "department": "Kinh doanh",
+    "location": "TP. Hồ Chí Minh",
+    "type": "Toàn thời gian",
+    "salary": "15 - 25 triệu + hoa hồng",
+    "description": "Tư vấn giải pháp thiết bị vệ sinh cho khách hàng B2B và B2C. Phát triển mối quan hệ với đại lý và chủ đầu tư.",
+    "requirements": [
+      "Tốt nghiệp ĐH trở lên, ưu tiên ngành Xây dựng/Kiến trúc",
+      "Kinh nghiệm 2+ năm trong lĩnh vực thiết bị vệ sinh hoặc vật liệu xây dựng",
+      "Kỹ năng giao tiếp và thuyết trình tốt",
+      "Có xe máy, sẵn sàng đi công tác"
+    ],
+    "benefits": [
+      "Lương cứng + hoa hồng không giới hạn",
+      "BHXH, BHYT đầy đủ",
+      "Du lịch công ty hàng năm",
+      "Đào tạo sản phẩm chuyên sâu"
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "thiet-ke-san-pham",
+    "title": "Thiết kế Sản phẩm (Industrial Designer)",
+    "department": "R&D",
+    "location": "Bình Dương",
+    "type": "Toàn thời gian",
+    "salary": "20 - 35 triệu",
+    "description": "Thiết kế sản phẩm thiết bị vệ sinh mới, phối hợp với đội ngũ kỹ thuật và marketing.",
+    "requirements": [
+      "Tốt nghiệp Thiết kế Công nghiệp hoặc tương đương",
+      "Thành thạo SolidWorks, Rhino, Keyshot",
+      "Portfolio thiết kế sản phẩm tiêu dùng",
+      "Hiểu biết về vật liệu sứ và kim loại"
+    ],
+    "benefits": [
+      "Môi trường sáng tạo",
+      "Tham gia triển lãm quốc tế",
+      "Lương thưởng cạnh tranh",
+      "Cơ hội thăng tiến nhanh"
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "ky-su-qa-qc",
+    "title": "Kỹ sư QA/QC",
+    "department": "Sản xuất",
+    "location": "Bình Dương",
+    "type": "Toàn thời gian",
+    "salary": "12 - 18 triệu",
+    "description": "Kiểm soát chất lượng sản phẩm tại nhà máy, đảm bảo tuân thủ tiêu chuẩn ISO.",
+    "requirements": [
+      "Tốt nghiệp Kỹ sư Cơ khí/Hóa/Vật liệu",
+      "Kinh nghiệm QA/QC 1+ năm",
+      "Hiểu biết ISO 9001",
+      "Tỉ mỉ, có trách nhiệm cao"
+    ],
+    "benefits": [
+      "Ca làm việc ổn định",
+      "Phụ cấp ca đêm",
+      "Bữa trưa tại nhà máy",
+      "Đào tạo ISO nội bộ"
+    ]
+  }
+]

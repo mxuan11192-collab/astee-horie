@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Lightweight",
+    "description": "Panel nhẹ 12.5x12.5cm — dễ xử lý và lắp đặt.",
+    "icon": "Feather"
+  },
+  {
+    "title": "Easy Installation",
+    "description": "Lắp nhanh, tiết kiệm thời gian và chi phí.",
+    "icon": "Wrench"
+  },
+  {
+    "title": "Durable & Long-lasting",
+    "description": "Chất liệu cao cấp, bền bỉ theo thời gian.",
+    "icon": "ShieldCheck"
+  },
+  {
+    "title": "Premium Look & Feel",
+    "description": "Nâng tầm không gian với vẻ ngoài sang trọng.",
+    "icon": "Sparkles"
+  },
+  {
+    "title": "Water Resistant",
+    "description": "Chống nước — phù hợp toilet space và spa.",
+    "icon": "Droplets"
+  },
+  {
+    "title": "SNS-Friendly",
+    "description": "Thiết kế đẹp trên ảnh và video mạng xã hội.",
+    "icon": "Camera"
+  }
+]

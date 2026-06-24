@@ -1,0 +1,80 @@
+CACH MO WEBSITE THE GOLD OF TOILET
+==================================
+
+CACH 1 (DE NHAT):
+  1. Vao thu muc: C:\Users\AHVN\gold-of-toilet-website
+  2. Double-click file: start.bat
+  3. Doi 10-15 giay, trinh duyet tu mo
+
+CACH 2 (Terminal):
+  1. Mo PowerShell hoac CMD
+  2. Chay:
+     cd C:\Users\AHVN\gold-of-toilet-website
+     npm install
+     npm run dev
+  3. Mo trinh duyet, vao: http://127.0.0.1:3000
+
+LUU Y QUAN TRONG:
+  - KHONG mo file .tsx hoac .html bang trinh duyet
+  - Phai chay "npm run dev" hoac "start.bat" truoc
+  - Neu loi "port 3000 in use", tat cua so server cu roi chay lai
+
+NEU VAN KHONG MO DUOC:
+  - Thu link: http://127.0.0.1:3000 (thay vi localhost)
+  - Kiem tra da cai Node.js: mo CMD, go "node -v"
+  - Tat tam firewall/antivirus thu
+
+DEPLOY LEN NETLIFY
+==================
+
+THU MUC DU AN:
+  C:\Users\AHVN\gold-of-toilet-website
+
+KHONG UPLOAD CAC THU MUC/FILE SAU (gay loi hoac nang ~1GB):
+  - node_modules/     (Netlify tu cai bang npm install)
+  - .next/            (Netlify tu build)
+  - .tmp-pptx-text/   (file tam, ~30MB)
+  - .tmp-catalogue-text.zip (file tam, ~29MB)
+
+CHI CAN UPLOAD (~75MB):
+  - src/
+  - public/
+  - messages/
+  - scripts/
+  - package.json
+  - package-lock.json
+  - netlify.toml
+  - next.config.ts
+  - tsconfig.json
+  - postcss.config.mjs
+  - eslint.config.mjs
+  - .nvmrc
+
+CACH DEPLOY DUNG (Next.js KHONG dung keo-tha folder):
+  1. Day code len GitHub (khuyen nghi), HOAC dung Netlify CLI
+  2. Netlify -> Add site -> Import from Git -> chon repo
+  3. Build command: npm run build
+  4. Publish directory: DE TRONG (khong dien . hoac thu muc goc)
+  5. Plugin @netlify/plugin-nextjs tu xu ly output
+
+NEU LOI "publish directory cannot be the same as base directory":
+  - Day la loi do Netlify dat Publish directory = thu muc goc (.)
+  - KHONG upload lai folder — phai SUA tren Netlify truoc:
+  1. Vao: https://app.netlify.com/projects/asteehorie/configuration/deploys
+  2. Build settings -> Edit
+  3. Publish directory: XOA TRONG (khong de . hay .next)
+  4. Save
+  5. Mo CMD (khong keo tha folder):
+     cd C:\Users\AHVN\gold-of-toilet-website
+     netlify deploy --prod
+
+TUYET DOI KHONG:
+  - Keo tha toan bo folder vao Netlify (Drop) — Next.js se loi publish directory
+  - Upload node_modules hoac .next
+
+NETLIFY CLI (khong can GitHub):
+  cd C:\Users\AHVN\gold-of-toilet-website
+  npm install -g netlify-cli
+  netlify login
+  netlify init
+  netlify deploy --build --prod
